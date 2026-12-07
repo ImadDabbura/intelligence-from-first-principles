@@ -51,13 +51,13 @@ My objective is to understand the nature of intelligence and the mathematical st
 
 ### Questions I return to
 
-- What would count as understanding or intelligence, and what can an experiment actually identify?
-- Which prior structure makes learning and generalization possible?
-- How do useful representations and abstractions emerge?
-- How do learned structures support composition, search and executable reasoning?
-- Which observations should a learner acquire, and how should it adapt?
-- When is a world model adequate for planning and control?
-- How can intelligence develop through evolution, open-ended discovery and interaction among agents?
+- **The world:** Which measurable properties of the data that real processes produce make them learnable by feasible computation, and which real data lack them?
+- **The selection:** Among the many explanations that fit the same data, which does a learning procedure reach, and in what language is that one the simple one?
+- **The price:** How general can a feasible learner be, and what does built-in structure buy as data and computation grow: nothing in the end, a constant, a faster rate, or the difference between possible and impossible?
+- **The reach:** What is present in data, or in what a system already knows, yet out of reach of feasible computation, and what does a system gain by computing on what it already has?
+- **The rule:** When does a learner that has seen finitely many cases end up with a description that stays right on cases unlike any it saw, and must the form of that description be given or can it be learned?
+- **The source:** How much more can a learner come to know by acting, asking or being taught than by watching, and what of that can never be recovered from more watching?
+- **Laws or anatomy:** Is there a short list of measurable quantities that predicts what a learner will learn, and at what cost, across different materials and procedures, or is each kind of learner a separate anatomy?
 
 These guide selection. They are not a requirement that every episode address every question.
 

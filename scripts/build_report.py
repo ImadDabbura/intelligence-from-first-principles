@@ -48,6 +48,32 @@ def publication_range(entries):
     return {'first': min(dates) if dates else None, 'last': max(dates) if dates else None}
 
 
+def long_date(value):
+    d = date.fromisoformat(value)
+    return f'{d.day} {d.strftime("%B")} {d.year}'
+
+
+def date_range(r):
+    return f"{long_date(r['first'])} – {long_date(r['last'])}" if r.get('first') else 'Publication dates not recorded'
+
+
+def sources_page(collections, backlog):
+    """SOURCES.md: each source's snapshot, screening and coverage, linked from the Library page."""
+    in_library = Counter(item['source_id'] for item in backlog)
+    lines = ['# Sources and coverage', '',
+             'Each source has its own inventory boundaries. These dates describe the material included here; '
+             'adding a source does not refresh the others.', '',
+             f'{len(collections)} sources, {sum(c["screened"] for c in collections)} entries screened, '
+             f'{len(backlog)} items in the [Library](https://imaddabbura.github.io/intelligence-from-first-principles/).', '']
+    for c in collections:
+        lines += [f"## [{c['name']}]({c['url']}) · {c['format']}", '',
+                  f"**Snapshot:** {long_date(c['snapshot_date'])} · **Screened:** {c['screened']} entries · "
+                  f"{date_range(c['inventory_range'])} · **In the Library:** {in_library.get(c['id'], 0)} · "
+                  f"[Source folder]({c['path']}/)", '',
+                  c['coverage_note'], '']
+    return '\n'.join(lines)
+
+
 def build_shared(root=ROOT):
     registry = load(root / 'collections.json')
     assert registry and len({c['id'] for c in registry}) == len(registry), 'Missing or duplicate sources'
@@ -141,6 +167,7 @@ def build_shared(root=ROOT):
     page = {k: payload[k] for k in ['schema_version', 'collections', 'summary', 'backlog', 'core']}
     outputs = {
         root / 'report.json': dump(payload),
+        root / 'SOURCES.md': sources_page(collections, backlog),
         root / 'index.html': template.replace('__PAYLOAD__', json.dumps(page, ensure_ascii=False).replace('</', '<\\/')),
     }
 

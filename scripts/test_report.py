@@ -50,8 +50,11 @@ class MultipleSources(unittest.TestCase):
         self.assertEqual(copies[-1]['format'], 'Lecture')
         self.assertEqual(copies[-1]['core'], [{'id': 'L1', 'relation': 'EXTENSION'}])
         self.assertEqual(data['collections'][0]['snapshot_date'], before['collections'][0]['snapshot_date'])
-        self.assertEqual({p.suffix for p in outputs}, {'.html', '.json'})
+        self.assertEqual({p.suffix for p in outputs}, {'.html', '.json', '.md'})
         self.assertEqual(sum(p.suffix == '.html' for p in outputs), 1)
+        sources = next(text for p, text in outputs.items() if p.name == 'SOURCES.md')
+        self.assertIn('[Test lecture series](https://example.org/lectures) · Lecture', sources)
+        self.assertIn('**In the Library:** 1 ·', sources)
         page = next(text for p, text in outputs.items() if p.suffix == '.html')
         self.assertNotIn('"episodes"', page)
 

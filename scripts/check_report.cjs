@@ -102,7 +102,10 @@ assert(nodes.list.innerHTML.includes('No matching items'));
 assert.equal(nodes.detail.innerHTML, '');
 nodes.search.value = ''; nodes.order.value = 'newest'; run('drawList()'); assert.equal(count(), total);
 assert.equal(run("esc('<script>bad()</script>')"), '&lt;script&gt;bad()&lt;/script&gt;');
-assert(nodes.coverage.innerHTML.includes('In the Library'));
+// The sources and their coverage live in SOURCES.md, linked from the page.
+assert(!html.includes('id="coverage"') && !html.includes('id="status-line"'), 'no source list on the page');
+assert(html.includes('blob/main/SOURCES.md">Sources and coverage</a>'), 'the page links to SOURCES.md');
+assert(fs.existsSync(path.join(root, 'SOURCES.md')), 'SOURCES.md is generated');
 
 // Deep links: an item key, the old unqualified MLST id, and a core idea.
 assert.equal(setup(payload, '#' + mlst.key.split(':')[1]).run('selected'), mlst.key);

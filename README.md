@@ -26,7 +26,7 @@ Downloaded transcripts, audio and complete publisher descriptions stay in my pri
 
 ## Sources
 
-Machine Learning Street Talk was the first source. The others are lecture series, institutes, conferences and the originators’ own writing, each with its own scope and snapshot date, listed under Sources and coverage in the Library. There is no target number of items: another talk needs to add an idea, a useful disagreement or a worked example.
+Machine Learning Street Talk was the first source. The others are lecture series, institutes, conferences and the originators’ own writing, each with its own scope and snapshot date, listed in [Sources and coverage](SOURCES.md). There is no target number of items: another talk needs to add an idea, a useful disagreement or a worked example.
 
 [Suggest a resource or correction](CONTRIBUTING.md). A useful suggestion names the question it helps answer and the passage, mechanism or result that makes it worth examining.
 

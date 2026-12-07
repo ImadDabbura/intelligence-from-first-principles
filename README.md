@@ -1,5 +1,7 @@
 # Intelligence from first principles
 
+**Browse the Library online: [imaddabbura.github.io/intelligence-from-first-principles](https://imaddabbura.github.io/intelligence-from-first-principles/)**
+
 I want to understand learning, modeling, intelligence and statistical structure from first principles deeply enough to discover better ways of building intelligent systems, and to explain those insights clearly to serious people.
 
 I am especially drawn to the **mathematical anatomy of learning systems**: how their representations, objectives, assumptions and learning dynamics fit together. I want to understand which structures make learning possible, why they work, where they fail and what those limits suggest about how to build better systems.
@@ -12,7 +14,7 @@ The [core](core/README.md) lists the ideas to master before branching out: 32 le
 
 Everything else sits in one [Library](https://imaddabbura.github.io/intelligence-from-first-principles/): 570 items from 23 sources in a single list, all in the same form. Each entry says why the item is here and what a closer look should settle, and is tied to the core ideas it serves. Pick a core idea to see its root text, where to start, and every item that teaches it or goes deeper, best sources first. Search and the source filter work across the whole list.
 
-Open the Library online at **https://imaddabbura.github.io/intelligence-from-first-principles/**. To use it offline, clone or download this repository and open **`index.html`** in a browser; it needs no installation, and video thumbnails load from YouTube only when you are online.
+To use it offline, clone or download this repository and open **`index.html`** in a browser; it needs no installation, and video thumbnails load from YouTube only when you are online.
 
 ## How I choose material
 

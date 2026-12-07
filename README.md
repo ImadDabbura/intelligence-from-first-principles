@@ -59,7 +59,7 @@ My objective is to understand the nature of intelligence and the mathematical st
 - **The source:** How much more can a learner come to know by acting, asking or being taught than by watching, and what of that can never be recovered from more watching?
 - **Laws or anatomy:** Is there a short list of measurable quantities that predicts what a learner will learn, and at what cost, across different materials and procedures, or is each kind of learner a separate anatomy?
 
-These guide selection. They are not a requirement that every episode address every question.
+These guide selection. They are not a requirement that every episode address every question. The current Library items were screened on 21–22 November 2026 against an earlier set of seven questions, which these replaced on 26 November 2026; the git history keeps the earlier set.
 
 ### The filter: does it earn a place?
 

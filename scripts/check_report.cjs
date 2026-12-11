@@ -105,7 +105,8 @@ nodes.search.value = ''; nodes.order.value = 'newest'; run('drawList()'); assert
 nodes.order.value = 'title'; run('drawList()');
 const firstTitles = [...nodes.list.innerHTML.matchAll(/<b>([^<]*)<\/b>/g)].slice(0, 20).map(m => m[1]);
 assert(firstTitles.every(t => !/^\s*(#\d|&quot;)/.test(t)), 'no numbered or quoted title jumps the queue');
-assert.equal(run(`items.find(i => i.title.startsWith('#033 ')).sortTitle.slice(0, 12)`), 'Karl Friston');
+const numbered = run(`items.filter(i => /^#\\d/.test(i.title)).map(i => [i.title, i.sortTitle])`);
+assert(numbered.length && numbered.every(([t, s]) => !s.startsWith('#') && t.endsWith(s)), 'episode numbers are dropped from the sort key');
 nodes.order.value = 'relevance'; run('drawList()');
 assert.equal(run("esc('<script>bad()</script>')"), '&lt;script&gt;bad()&lt;/script&gt;');
 // The sources and their coverage live in SOURCES.md, linked from the page.

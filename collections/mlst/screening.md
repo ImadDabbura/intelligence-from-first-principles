@@ -2,7 +2,7 @@
 
 Snapshot: **26 October 2026**. I screened publisher descriptions, summaries, notes and resources. High and medium priority are reading decisions, not recommendations to watch.
 
-**269 Videos-tab uploads: 127 high priority, 115 medium priority, 19 skips and 8 with insufficient information.** The high-priority uploads are in the Library.
+**269 Videos-tab uploads: 127 high priority, 115 medium priority, 19 skips and 8 with insufficient information.** All 127 high-priority uploads were then read in full (53 rated core, 60 worthwhile, 14 worth only selected passages). **47 are in the Library:** the episodes rated core, less those that repeat a topic covered more deeply by another episode or by the guest's own lecture or paper already in the Library.
 
 Two livestreams and 37 unmatched podcast-feed entries appear separately below. Feed entries may be alternate editions; they are not 37 additional verified videos. Full publisher text stays in the private research archive.
 
@@ -26,7 +26,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=615B5nyMFPk) · 2026-10-09T21:31:57-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Presents ASAL's foundation-model-guided search over artificial worlds and evolutionary Core War, alongside a path-dependent account of representation.
 
@@ -68,7 +70,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=yB6_iFGTq9k) · 2026-09-26T12:32:30-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Examines agent-harness evolution with a fixed base model, four levels of self-improvement and held-out evaluation.
 
@@ -82,7 +86,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=72Im-Mm5JKs) · 2026-09-23T11:06:15-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Presents TabPFN as an amortised Bayesian predictor trained on synthetic structural-causal datasets, including prior design and causal extensions.
 
@@ -96,7 +100,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=1S1B4XkFCD8) · 2026-09-21T08:09:54-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Compares energy models, flows, diffusion and sampling costs, then argues for constraints and control-aware learning when real data is expensive.
 
@@ -110,7 +116,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=L6tLBApQN-g) · 2026-09-15T09:00:26-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: selected passages · not in the Library
+
+**Library:** The full reading found only selected passages worth studying; the Library keeps only episodes rated core.
 
 **Publisher promise:** Explains Cosmos's reasoning/diffusion towers, shared temporal coordinates and joint learning of dynamics and policy, with simulator-based policy ranking.
 
@@ -124,7 +132,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=ixu0H8bsCts) · 2026-09-14T13:28:15-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Details continuous audio embeddings, delayed dual streams, codec design, flow matching and autoregressive error accumulation in Voxtral.
 
@@ -138,7 +148,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=P4bYjTJvD28) · 2026-09-11T14:35:37-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Combines a social/contextual account of creativity with Replica's redacted-paper tasks and Faraday's RL-based steering of coding agents.
 
@@ -166,7 +178,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=_egu7OFem-k) · 2026-09-02T14:15:54-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Examines concept manifolds, modular computation, manifold-aware steering and interpretability as a training control loop.
 
@@ -208,7 +220,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=revreN8LZ_M) · 2026-08-10T15:55:05-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Uses hierarchical generative structure to explain depth, abstraction and sample efficiency, including latent prediction and diffusion phase transitions.
 
@@ -222,7 +234,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=n1Qk8xbqF-M) · 2026-07-31T13:12:29-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Walks through contrastive belief updates to distinguish reward seeking from superficially desirable behaviour.
 
@@ -250,7 +264,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=Vg6FBKTlfOw) · 2026-07-01T07:26:52-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Examines an interactive ARC solver, frame-change exploration, goal acquisition and failures after action-efficiency scoring changes.
 
@@ -264,7 +280,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=5pieVHmlbyk) · 2026-06-28T16:38:07-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Connects program reconstruction and autoformalisation to a thermodynamic chip that solves stochastic differential equations physically.
 
@@ -278,7 +296,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=e3gBwLWAerw) · 2026-06-22T15:43:36-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Dissects AlphaFold's Evoformer, invariant point attention, loss functions and ablations while distinguishing prediction from biological understanding.
 
@@ -304,7 +322,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=AREWYbVtX64) · 2026-05-20T01:26:23-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Frames intelligence as an economic collective system and covers prediction-powered inference, conformal guarantees, e-values and data markets.
 
@@ -332,7 +350,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=EInEmGaMRLc) · 2026-03-13T14:00:10-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · not in the Library
+
+**Library:** Rated core, but the longer episode with Lange on the same topic (“Can AI Improve Itself?”) is in the Library.
 
 **Publisher promise:** Details Shinka's program islands, LLM mutations and adaptive bandit model selection, with co-evolving problems as the research goal.
 
@@ -360,7 +380,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=M2iX6HQOoLg) · 2026-02-15T23:51:14-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Presents BFF code-replication experiments, cooperation-matrix eigenvalues and coagulation dynamics, including a blocked-ancestry intervention.
 
@@ -374,7 +396,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=Ucqfb33GJJ4) · 2026-01-25T02:15:49-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: selected passages · not in the Library
+
+**Library:** The full reading found only selected passages worth studying; the Library keeps only episodes rated core.
 
 **Publisher promise:** Contrasts planning with input-output equivalence and links state optimisation in energy models to Bayesian inference, JEPA and brain modularity.
 
@@ -416,7 +440,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=9suqiofCiwM) · 2025-12-31T11:35:15-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Proposes object-centred, compositional world models grounded in physics, uncertainty detection and exchangeable model components.
 
@@ -430,7 +456,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=RvYSsi6rd4g) · 2025-12-29T23:17:08-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Connects predictive perception, animal planning and counterfactual behaviour to the evolution of social cognition and language.
 
@@ -472,7 +498,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=AWqvBdqCAAE) · 2025-12-22T11:46:55-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Proposes categorical structure for network design through morphisms, weight sharing, recursive folds and algorithmic carry operations.
 
@@ -500,7 +526,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=QWidx8cYVRs) · 2025-12-13T14:02:02-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · not in the Library
+
+**Library:** Rated core, but Yi Ma’s own lecture and paper on the same topic are in the Library.
 
 **Publisher promise:** Derives white-box transformer structure from parsimony and self-consistency, covering noise, benign nonconvexity and coding-rate reduction.
 
@@ -514,7 +542,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=4APMGvicmxY) · 2025-12-07T15:59:59-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Introduces Tensor Logic as a common representation for neural and symbolic computation, with predicate invention and deductive/analogical modes.
 
@@ -528,7 +558,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=DtePicx_kFY) · 2025-11-23T09:11:59-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Presents Continuous Thought Machines, neural temporal dynamics, adaptive pondering and maze/Sudoku evaluation.
 
@@ -582,7 +614,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=rMSEqJ_4EBk) · 2025-10-21T10:01:12-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Uses BFF replication and symbiogenesis to argue for computational life, then examines consciousness and collective human-AI intelligence.
 
@@ -624,7 +658,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=FcnLiPyfRZM) · 2025-09-27T09:17:08-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: selected passages · not in the Library
+
+**Library:** The full reading found only selected passages worth studying; the Library keeps only episodes rated core.
 
 **Publisher promise:** Explains evolutionary search over natural-language ARC rules checked against examples, then contrasts knowledge webs with deductive structure.
 
@@ -638,7 +674,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=M-jTeBCEGHc) · 2025-09-19T09:01:15-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Uses simplicity bias, double descent and Bayesian marginalisation to explain generalisation in overparameterised models.
 
@@ -708,7 +744,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=ekgvWeHidJs) · 2025-08-05T07:28:11-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: selected passages · not in the Library
+
+**Library:** The full reading found only selected passages worth studying; the Library keeps only episodes rated core.
 
 **Publisher promise:** Introduces Genie 3's interactive generated worlds, consistency, evaluation and proposed use for training embodied agents.
 
@@ -736,7 +774,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=HR-_U0Pzl1Y) · 2025-07-21T13:09:59-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: selected passages · not in the Library
+
+**Library:** The full reading found only selected passages worth studying; the Library keeps only episodes rated core.
 
 **Publisher promise:** Explains thermal-noise hardware for MCMC and its relation to probabilistic ML before developing an accelerationist philosophy.
 
@@ -778,7 +818,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=KKUKikuV58o) · 2025-07-05T17:22:35-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Develops the fractured-entangled-representation hypothesis, contrasting target optimisation with path-dependent, evolvable representations.
 
@@ -874,7 +914,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=vC9nAosXrJw) · 2025-05-14T11:33:20-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Explains AlphaEvolve's code evolution, evaluation cascades and alternative search representations, including evolving a search algorithm itself.
 
@@ -888,7 +928,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=SP-kORMUZns) · 2025-04-23T07:09:32-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Presents small-data random-initialisation results, a supervised/self-supervised objective equivalence and localisation failures in earth-data models.
 
@@ -902,7 +944,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=zv6qzWecj5c) · 2025-04-10T11:06:10-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Examines probabilistic neural coding, lossy language, system boundaries and inability to identify beliefs separately from rewards through behaviour.
 
@@ -916,7 +960,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=oYTm0p3DCzg) · 2025-04-08T13:50:37-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Compares induction and transduction, DreamCoder wake-sleep learning, Autumn's hidden-state inference and resource-rational abstraction.
 
@@ -972,7 +1016,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=TQDCsyuuwsg) · 2025-03-23T16:13:47-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Debates whether algorithm-learning bottlenecks arise from gradient descent, representation or neural-language semantics, then introduces interactive MARA tasks.
 
@@ -986,7 +1032,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=3p0O28W1ZHg) · 2025-03-22T14:46:58-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Details Long-T5 pretraining and per-puzzle adaptation, beam-vote reasoning and limitations of frozen vision encoders and softmax.
 
@@ -1000,7 +1048,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=yQPduek-Q5s) · 2025-03-19T14:41:11-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Uses GSM-Symbolic's templated perturbations to challenge apparent mathematical reasoning and proposes learning efficiency rather than achievement as intelligence.
 
@@ -1014,7 +1064,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=DL7qwmWWk88) · 2025-03-18T15:32:41-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Connects procedural-knowledge attribution, adversarial features, DynaBench and demographic feedback to model robustness.
 
@@ -1028,7 +1080,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=mt3Im4j5iaQ) · 2025-03-17T17:28:31-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: selected passages · not in the Library
+
+**Library:** The full reading found only selected passages worth studying; the Library keeps only episodes rated core.
 
 **Publisher promise:** Explains the ARChitects' token-probability search and multi-view verification, then debates discrete versus continuous reasoning and o3.
 
@@ -1054,7 +1108,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=FAspMnu4Rt0) · 2025-03-08T14:09:11-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Explains copying/counting failures through finite precision, graph information flow, over-squashing and softmax attention limits.
 
@@ -1068,7 +1122,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=1kwbp8hRRfs) · 2025-03-01T07:26:44-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Describes DiscoPOP's evolutionary loss-function discovery, LLM mutation operators, black-box optimisation and archive-based exploration.
 
@@ -1082,7 +1136,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=PHBItVuudbU) · 2025-02-19T09:01:51-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Uses a VAE-style program manifold and differentiable search during training and inference to solve ARC tasks without explicit code.
 
@@ -1096,7 +1150,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=Jr_nGkCG3og) · 2025-02-18T10:37:29-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Connects GPU-native environments to mirror learning and evolved policy-optimisation rules, then discusses communication and decentralisation.
 
@@ -1110,7 +1166,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=mTX_sAq--zY) · 2025-02-12T12:33:34-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Walks through the winning ARC system's grid encoding, test-time adaptation, DFS probabilities, symmetry validation and search-tree entropy.
 
@@ -1124,7 +1182,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=8u2pW2zZLCs) · 2025-02-11T14:24:19-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Explains xLSTM's exponential gates and matrix memory, fixed-memory advantages and proposed symbolic integration.
 
@@ -1138,7 +1198,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=l3O2J3LMxqI) · 2025-02-08T07:08:36-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Uses spline partitions to explain training geometry, delayed robustness, reconstruction-learning biases and intrinsic-dimensional control.
 
@@ -1166,7 +1226,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=2xFTNXK6AzQ) · 2025-01-22T17:31:30-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Examines planning evaluations, reasoning-versus-retrieval failures and hybrid verification while speculating about o1's search architecture.
 
@@ -1180,7 +1242,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=14DXtvRJeNU) · 2025-01-19T16:24:20-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Uses influence functions to trace reasoning back to distributed pretraining sources, highlighting code and systematic generalisation.
 
@@ -1208,7 +1272,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=G1ARvwQntAU) · 2025-01-15T10:55:19-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Combines Bayesian-oracle design with GFlowNets, complexity-based compositionality and recurrent/discrete-attractor architectures.
 
@@ -1222,7 +1288,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=w9WE1aOPjHc) · 2025-01-08T18:39:02-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Compares induction and transduction, latent program search and graph synthesis through ARC results and compute-efficiency curves.
 
@@ -1236,7 +1304,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=mw5WIDGRLnA) · 2025-01-03T18:22:45-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Explains POET, novelty search, ADAS and OMNI-EPIC, using foundation-model interestingness judgements to evolve environments and skills.
 
@@ -1250,7 +1318,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=YpFaPKOeNME) · 2024-12-07T12:31:45-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Details sparse autoencoder mathematics, induction heads, activation patching and scaling, alongside limits of feature steering.
 
@@ -1264,7 +1332,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=C6sSs6NgANo) · 2024-11-30T12:08:36-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Hübotter connects test-time adaptation, transduction and Bayesian surrogate uncertainty to allocating learning resources locally.
 
@@ -1278,7 +1346,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=XFMk0snybAc) · 2024-11-24T23:35:37-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Chaudhuri explains COPRA theorem proving, learned concept libraries and symbolic regression as routes to reasoning and mathematical discovery.
 
@@ -1304,7 +1372,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=VgPrjHxIS0I) · 2024-11-17T23:11:30-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Belrose explains LEACE concept erasure, statistical-moment simplicity biases and critiques probabilistic arguments about agency.
 
@@ -1318,7 +1386,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=vei7uf9wOxI) · 2024-11-16T11:45:21-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · not in the Library
+
+**Library:** Rated core, but Hübotter’s longer interview on the same topic (“Test-Time Adaptation: A New Frontier in AI”) is in the Library.
 
 **Publisher promise:** A research presentation introduces SIFT data selection, Vapnik-style local learning and experiments across text and vision.
 
@@ -1398,7 +1468,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=6w5xr8BYV8M) · 2024-10-24T08:22:05-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · not in the Library
+
+**Library:** Rated core, but Levin’s own talk and founding paper on the same topic are in the Library.
 
 **Publisher promise:** Levin describes learning in small chemical networks, multiscale control and cognitive light cones as ways to study non-neural cognition.
 
@@ -1426,7 +1498,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=hf18w6CuY8o) · 2024-10-22T14:15:06-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Namjoshi develops free-energy minimization, Markov blankets and continuous versus discrete active-inference models for perception, action and exploration.
 
@@ -1454,7 +1528,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=3ZTNps2PraM) · 2024-10-19T08:05:09-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Palmarini explains dream decompiling, library learning and compute/data-efficiency tradeoffs in Bayesian program induction.
 
@@ -1468,7 +1542,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=7bmhjt1cpRs) · 2024-10-16T11:51:25-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Dietterich discusses uncertainty quantification, formal-system integration, knowledge graphs and open-category detection as limitations and extensions of LLMs.
 
@@ -1482,7 +1558,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=ZTE-JVd_QkA) · 2024-10-15T04:28:05-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Ororbia connects mortal computation and MILLS with predictive coding, local credit assignment and continual learning implementations.
 
@@ -1496,7 +1574,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=s7_NlkBwdj8) · 2024-10-12T14:14:18-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Chollet uses compositional failure examples to motivate ARC and a deep-learning/program-synthesis hybrid in an AGI-24 keynote.
 
@@ -1538,7 +1618,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=6DrCq8Ry2cw) · 2024-10-04T15:35:40-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Rocktäschel explains open-endedness, observer-relative interestingness, evolving prompts and systems that generate their own learnable challenges.
 
@@ -1566,7 +1646,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=WlWAhjPfROU) · 2024-09-27T11:52:52-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: selected passages · not in the Library
+
+**Library:** The full reading found only selected passages worth studying; the Library keeps only episodes rated core.
 
 **Publisher promise:** Khan presents debate experiments and sandwiching protocols for extracting reliable judgments from less knowledgeable evaluators.
 
@@ -1594,7 +1676,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=meUtWtY00H8) · 2024-09-18T13:08:21-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Solms argues for brainstem affect as the basis of consciousness using lesion evidence and connects homeostatic regulation to exploration.
 
@@ -1636,7 +1720,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=kbt0ZFoI2Hc) · 2024-09-13T11:38:48-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Edwards explains Genie latent-action learning from video, compression and fidelity, and transferring inferred actions to robotics.
 
@@ -1690,7 +1776,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=DP454c1K_vQ) · 2024-08-28T08:16:21-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Schmidhuber discusses compression, universal search, meta-learning and teacher-free reinforcement learning amid a history of neural architectures.
 
@@ -1718,7 +1806,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=9BC9BsZRCKQ) · 2024-08-21T23:27:31-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Ilyas explains datamodels, TRAK and adversarial examples as learned nonrobust features, plus data-selection biases.
 
@@ -1760,7 +1848,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=W485bz0_TdI) · 2024-08-14T22:24:56-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Nguyen models transformer predictions with n-gram statistics, proposing holdout-free overfitting detection and a progression from simple to complex rules.
 
@@ -1802,7 +1892,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=y1WnHpedi2A) · 2024-07-29T12:59:17-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Kambhampati presents planning/self-verification failures and the LLM-Modulo framework coupling generative proposals with external checks.
 
@@ -1858,7 +1950,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=z9j3wB1RRGA) · 2024-07-06T12:00:40-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Greenblatt explains solving ARC through many generated Python programs and relates this to reasoning, agency and human learning.
 
@@ -1900,7 +1994,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=jSAT_RuJ_Cg) · 2024-06-18T15:00:01-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** MindsAI describe generated-task pretraining and test-time fine-tuning, comparing their method with program generation and debating ARC validity.
 
@@ -1928,7 +2024,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=Bpgloy1dDn0) · 2024-05-23T17:26:46-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Bhargava and Witkowski model LLMs as stochastic dynamical systems and study reachable outputs and self-attention controllability.
 
@@ -1942,7 +2040,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=bk_xCikDUDQ) · 2024-05-01T15:30:33-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Parr develops both conceptual and mathematical active inference, covering variational inference, causality, priors and agent boundaries.
 
@@ -2012,7 +2110,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=rie-9AEhYdY) · 2024-04-01T05:31:30-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Lessard proposes monads and algebraic structure for composable deep-learning architectures and discusses neural computation limits.
 
@@ -2026,7 +2126,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=s3C0sEwixkQ) · 2024-03-20T11:18:00-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Jiang and Rigter present reward-free curricula, minimax regret and WAKER for robust latent world models across environments.
 
@@ -2148,7 +2248,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=sJXn4Cl4oww) · 2023-12-26T14:00:09-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Prince explains spline views, overparameterization, data manifolds, hierarchical representation and unresolved deep-learning generalization.
 
@@ -2162,7 +2264,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=2wnJ6E6rQsU) · 2023-11-20T13:41:22-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** De Vries connects Bayesian signal processing and adaptive hearing aids to message passing, abstraction and online structural learning.
 
@@ -2176,7 +2280,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=qxEfcrmTWO4) · 2023-11-05T07:07:17-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Da Costa derives active-inference foundations and proposes core-knowledge constraints, factor graphs and structured model learning.
 
@@ -2204,7 +2310,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=_Ygf0GnlwmY) · 2023-10-28T06:19:53-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Nanda explains modular-addition circuits, superposition, induction heads and causal activation interventions as ways to reverse engineer neural algorithms.
 
@@ -2260,7 +2366,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=29gkDpR2orc) · 2023-09-10T11:01:27-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Mitchell argues for cognitive-science experiments and ConceptARC to separate benchmark success from multidimensional understanding.
 
@@ -2274,7 +2380,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=bL00-jtRrMA) · 2023-09-05T14:17:46-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Friston, Buckley and Ramstead compare operational closure with Markov blankets and derive goal-directed behavior in a specified dynamical regime.
 
@@ -2302,7 +2410,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=q27XMPm5wg8) · 2023-08-13T02:00:11-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Schmidhuber describes one network modifying another’s weights, predictive world models and adversarial curiosity, alongside history and AI risk.
 
@@ -2330,7 +2440,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=8qb28P7ksyE) · 2023-07-15T17:49:25-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: selected passages · not in the Library
+
+**Library:** The full reading found only selected passages worth studying; the Library keeps only episodes rated core.
 
 **Publisher promise:** Ramstead explains persistence and system identity through FEP and Markov blankets, with technical critiques and application discussion.
 
@@ -2616,7 +2728,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=fhn6ZtD6XeE) · 2023-03-13T14:05:17-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Tests semantic competence using systematicity, conceptual combinations, grounding, and theory of mind.
 
@@ -2630,7 +2742,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=V_VXOdf1NMw) · 2023-03-11T08:44:39-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Develops collective intelligence through active inference, Markov blankets, and part-whole hierarchies.
 
@@ -2738,7 +2852,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=VvXfK-Qle-Y) · 2023-01-28T09:03:44-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Uses paired human/machine task distributions to test language- and program-derived inductive biases.
 
@@ -2794,7 +2908,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=7oJui4eSCoY) · 2022-12-22T18:28:42-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Links interpretability to long-tail performance, input simplification, pruning, and bias.
 
@@ -2808,7 +2924,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=80i6D2TJdQ4) · 2022-12-20T09:17:26-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Teaches algorithms as composable skills through staged in-context prompting.
 
@@ -2850,7 +2968,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=24u6CTV4t1k) · 2022-12-11T15:49:27-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Learns an elastic metric for geodesic regression on cell-shape manifolds.
 
@@ -2864,7 +2984,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=9dLd6n9yT8U) · 2022-12-10T17:22:20-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Explains spectral interpretations of self-supervision and analytic effects of augmentation.
 
@@ -2878,7 +3000,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=1lkdWduuN14) · 2022-12-08T15:32:51-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Relates category theory, GNNs, dynamic programming, expander propagation, and extrapolation.
 
@@ -2892,7 +3014,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=5Yd28ssDutA) · 2022-12-06T09:19:41-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Tests whether language models infer contextual implicatures.
 
@@ -2934,7 +3058,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=iqkkkA9dtY0) · 2022-11-19T20:02:19-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Examines diversity preservation, populations, creativity, and RL overfitting.
 
@@ -2990,7 +3116,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=MDt2e8XtUcA) · 2022-04-29T06:49:46-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: selected passages · not in the Library
+
+**Library:** The full reading found only selected passages worth studying; the Library keeps only episodes rated core.
 
 **Publisher promise:** Explains emergence through learned graph cellular automata, PDE connections, and multiscale computation.
 
@@ -3032,7 +3160,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=jAGIuobLp60) · 2022-03-25T11:10:32-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Explains neural architectures through diffusion, oversquashing, rewiring, and graph tests.
 
@@ -3060,7 +3190,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=ZaOp1KNhpUQ) · 2022-03-12T05:11:40-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: selected passages · not in the Library
+
+**Library:** The full reading found only selected passages worth studying; the Library keeps only episodes rated core.
 
 **Publisher promise:** Analyzes neural prediction through geometric error bounds, basis placement, and dimension reduction.
 
@@ -3088,7 +3220,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=dhM0_EKLg9k) · 2022-03-03T23:03:38-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Presents a distributional model that learns grounded truth-conditional semantics.
 
@@ -3102,7 +3234,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=xKQ-F2-o8uM) · 2022-03-02T01:38:45-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Develops FEP through stochastic attractors, fuzzy Markov boundaries, and multiscale organization.
 
@@ -3158,7 +3292,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=M49TMqK5uCE) · 2022-02-21T16:15:27-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Explains GFlowNets for diverse search, causal graphs, and abstract world models.
 
@@ -3172,7 +3306,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=86ib0sfdFtw) · 2022-01-04T04:24:21-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Analyzes spline partitions, high-dimensional extrapolation, and joint-embedding world models.
 
@@ -3186,7 +3320,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=bIZB1hIJ4u8) · 2021-09-18T18:52:25-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · not in the Library
+
+**Library:** Rated core, but Bronstein’s own lecture and blueprint talk on the same topic are in the Library.
 
 **Publisher promise:** Unifies architectures through symmetry, invariance, and structured domains.
 
@@ -3200,7 +3336,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=6VQILbDqaI4) · 2021-09-03T10:48:50-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Explains intelligence through many cortical models, sparse codes, and reference-frame movement.
 
@@ -3268,7 +3404,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=EXJmodhu4_4) · 2021-06-20T18:57:44-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Explains DINO, Barlow Twins, PAWS, augmentation, and collapse avoidance.
 
@@ -3296,7 +3432,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=X9uSV1YcOy4) · 2021-05-19T04:35:48-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Maps compositional meaning to categorical quantum structure and diagrammatic calculus.
 
@@ -3310,7 +3448,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=_eHRICHlg1k) · 2021-04-30T18:23:30-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Uses adversarial and unadversarial examples to study features, transfer, and certifiable robustness.
 
@@ -3324,7 +3462,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=J0p_thJJnoo) · 2021-04-16T05:44:28-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Defines intelligence through abstraction and skill acquisition, contrasting neural interpolation with program synthesis.
 
@@ -3338,7 +3476,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=ehNGGYFO6ms) · 2021-04-03T17:45:41-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Proposes autoformalization and learned reasoning primitives as a path to general reasoning.
 
@@ -3352,7 +3490,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=hfaZwgk_iS0) · 2021-03-23T14:34:30-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Explains meta-gradients, self-tuning agents, intrinsic control, and lifelong adaptation.
 
@@ -3366,7 +3504,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=0LIACHcxpHU) · 2021-03-14T05:57:55-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Examines explanation quality, dependent features, saliency failures, and uncertainty.
 
@@ -3420,7 +3560,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=aisgNLypUKs) · 2021-02-03T12:43:14-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Models hierarchical visual binding using temporal spikes and synaptic plasticity.
 
@@ -3434,7 +3576,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=2PenK06tvE4) · 2021-01-31T07:42:09-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Explains brittle predictive features, memorization, and limits of adversarial defenses.
 
@@ -3448,7 +3590,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=Q0kN_ZHHDQY) · 2021-01-23T15:34:24-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Uses MDL probing and objective comparisons to study transformer representations.
 
@@ -3462,7 +3604,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=lhYGXYeMq_E) · 2021-01-19T17:54:45-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · not in the Library
+
+**Library:** Rated core, but Stanley’s own founding paper, conference tutorial and Brain Inspired interview on the same topic are in the Library.
 
 **Publisher promise:** Explains deceptive objectives through Picbreeder, NEAT, POET, and stepping-stone search.
 
@@ -3476,7 +3620,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=RQ31MHw84o0) · 2021-01-10T17:44:52-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: selected passages · not in the Library
+
+**Library:** The full reading found only selected passages worth studying; the Library keeps only episodes rated core.
 
 **Publisher promise:** Explains priors, evidence updates, computational integration, MCMC, and Bayesian optimization.
 
@@ -3490,7 +3636,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=mmDw5glry9w) · 2021-01-03T09:54:14-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Explores equivariant, quantum-deformed, and probabilistic-numerical networks.
 
@@ -3518,7 +3664,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=KkR24ieh5Ow) · 2020-12-13T12:13:46-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Develops the FEP formalism, complexity minimization, boundaries, and brain anatomy.
 
@@ -3532,7 +3680,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=1EqJyMy0LnE) · 2020-12-05T16:32:32-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Compares representations across width/depth, losses, and contrastive training.
 
@@ -3560,7 +3708,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=h-dYzjF8eFA) · 2020-11-20T12:18:42-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Explains pure exploration, bandit lower bounds, stopping, and optimization.
 
@@ -3574,7 +3722,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=b9qwLkJW2ig) · 2020-11-04T11:14:36-08:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: selected passages · not in the Library
+
+**Library:** The full reading found only selected passages worth studying; the Library keeps only episodes rated core.
 
 **Publisher promise:** Proposes typed ontologies and missing-information reasoning as the basis of NLU.
 
@@ -3602,7 +3752,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=sQFxbQ7ade0) · 2020-10-20T16:39:35-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Connects hardware constraints with pruning, rare-feature forgetting, and local updates.
 
@@ -3628,7 +3780,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=uqJ2hbDGHjY) · 2020-09-13T17:35:37-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Explains swapped cluster prediction, online assignments, and multiview augmentation.
 
@@ -3642,7 +3794,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=mEVnu-KZjq4) · 2020-06-18T18:46:14-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Analyzes skill-acquisition efficiency, priors, generalization difficulty, and ARC.
 
@@ -3670,7 +3824,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=HnZDmxYnpg4) · 2020-05-25T02:10:42-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Regularizes trajectory optimization with denoising autoencoders to prevent exploiting world-model errors.
 
@@ -3684,7 +3838,7 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=SfjJoevBbjU) · 2020-05-02T11:17:15-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: core · in the Library
 
 **Publisher promise:** Investigates trainable subnetworks, rewinding, mode connectivity, and early learning.
 
@@ -3698,7 +3852,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=N-7rdJK4xlE) · 2020-04-23T17:37:33-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: selected passages · not in the Library
+
+**Library:** The full reading found only selected passages worth studying; the Library keeps only episodes rated core.
 
 **Publisher promise:** Reviews controlled T5 comparisons of architecture, data, fine-tuning, and compute.
 
@@ -3712,7 +3868,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=1MprzvYNpY8) · 2020-04-17T06:44:16-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: worthwhile · not in the Library
+
+**Library:** The full reading rated it worthwhile; the Library keeps only episodes rated core.
 
 **Publisher promise:** Uses contrastive visual learning to make pixel-based RL more sample efficient.
 
@@ -3726,7 +3884,9 @@ Two livestreams and 37 unmatched podcast-feed entries appear separately below. F
 
 [Original source](https://www.youtube.com/watch?v=sIv-JoFf-Ww) · 2020-04-09T16:29:39-07:00
 
-**Read transcript** · high priority
+**Read transcript** · high priority · full reading: selected passages · not in the Library
+
+**Library:** The full reading found only selected passages worth studying; the Library keeps only episodes rated core.
 
 **Publisher promise:** Explains POET's joint invention of environments and solutions.
 

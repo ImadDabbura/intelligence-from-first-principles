@@ -31,6 +31,19 @@ def build():
     high = [e for e in episodes if e['screening'].get('priority') == 'high']
     medium = sum(e['screening'].get('priority') == 'medium' for e in episodes)
     assert all(e['screening']['decision'] == 'read_transcript' for e in high)
+    # A full-transcript reading of the high-priority uploads decided which enter the Library.
+    selection = screening['statistics']['library_selection']
+    assert all(e['screening'].get('full_reading') and isinstance(e['screening'].get('in_library'), bool) for e in high), 'Every high-priority upload needs a Library decision'
+    library = [e for e in high if e['screening']['in_library']]
+    left_out = [e for e in high if not e['screening']['in_library']]
+    assert all(e['screening']['full_reading'] == 'core' for e in library), 'Only episodes rated core enter the Library'
+    assert all(e['screening'].get('library_note') for e in left_out), 'Every left-out episode needs a reason'
+    assert (len(library), len(left_out)) == (selection['in_library'], selection['left_out']), 'Library totals disagree with the screening record'
+    assert Counter(e['screening']['full_reading'] for e in high) == selection['full_reading'], 'Full-reading totals disagree'
+    rule = (f"All {len(high)} high-priority uploads were then read in full ({selection['full_reading']['core']} rated core, "
+            f"{selection['full_reading']['worthwhile']} worthwhile, {selection['full_reading']['selected_passages']} worth only selected passages). "
+            f"**{len(library)} are in the Library:** the episodes rated core, less those that repeat a topic covered more deeply by another episode "
+            "or by the guest's own lecture or paper already in the Library.")
     counts = (f"**269 Videos-tab uploads: {len(high)} high priority, {medium} medium priority, "
               f"{decisions['skip']} skips and {decisions['insufficient_information']} with insufficient information.**")
     outputs = {}
@@ -38,21 +51,28 @@ def build():
     content = '# Machine Learning Street Talk\n\n'
     content += 'Snapshot: **26 October 2026**. The first filter covers **269 uploads published 9 April 2020–26 October 2026**.\n\n'
     content += '[First filter](screening.md) · [Methodology](../../README.md#methodology) · [Scope record](scope-and-method.json) · [Library](../../index.html)\n\n'
-    content += counts + ' The high-priority uploads are in the Library, in the same form as every other source.\n\n'
-    content += f'## In the Library ({len(high)})\n\n'
-    content += '\n'.join(f"- [{title(e)}]({e['url']})" for e in sorted(high, key=lambda e: e['title'].casefold())) + '\n'
+    content += counts + ' ' + rule + ' They appear in the same form as every other source.\n\n'
+    content += f'## In the Library ({len(library)})\n\n'
+    content += '\n'.join(f"- [{title(e)}]({e['url']})" for e in sorted(library, key=lambda e: e['title'].casefold())) + '\n'
+    content += f'\n## Read in full, not in the Library ({len(left_out)})\n\n'
+    content += '\n'.join(f"- [{title(e)}]({e['url']}): {e['screening']['library_note']}" for e in sorted(left_out, key=lambda e: e['title'].casefold())) + '\n'
     outputs[C / 'README.md'] = content
 
     content = '# First filter\n\n'
     content += 'Snapshot: **26 October 2026**. I screened publisher descriptions, summaries, notes and resources. High and medium priority are reading decisions, not recommendations to watch.\n\n'
-    content += counts + ' The high-priority uploads are in the Library.\n\n'
+    content += counts + ' ' + rule + '\n\n'
     content += 'Two livestreams and 37 unmatched podcast-feed entries appear separately below. Feed entries may be alternate editions; they are not 37 additional verified videos. Full publisher text stays in the private research archive.\n\n'
     for heading, group in [('Videos-tab uploads', 'episodes'), ('Separate livestreams', 'livestreams'), ('Supplementary feed entries', 'supplementary_feed_entries')]:
         content += f'## {heading}\n\n'
         for e in screening[group]:
             s = e['screening']
             content += f"### {e['title']}\n\n[Original source]({e['url']}) · {e.get('published_at', 'Date unavailable')}\n\n"
-            content += f"**{label(s['decision'])}**" + (f" · {s['priority']} priority" if s.get('priority') else '') + '\n\n'
+            content += f"**{label(s['decision'])}**" + (f" · {s['priority']} priority" if s.get('priority') else '')
+            if s.get('full_reading'):
+                content += f" · full reading: {label(s['full_reading']).lower()} · " + ('in the Library' if s['in_library'] else 'not in the Library')
+            content += '\n\n'
+            if s.get('library_note'):
+                content += f"**Library:** {s['library_note']}\n\n"
             for name, key in [('Publisher promise', 'publisher_promise'), ('Reason for the decision', 'screening_reason'), ('Question to settle', 'transcript_question'), ('Caveat', 'caveat')]:
                 if s.get(key):
                     content += f"**{name}:** {s[key]}\n\n"
@@ -60,7 +80,7 @@ def build():
 
     for filename, text in outputs.items():
         assert not re.search(r'/Users/|/private/(?:tmp|var)/|file://', text), f'Local path in {filename}'
-    return outputs, {'screened': len(episodes), 'high': len(high)}
+    return outputs, {'screened': len(episodes), 'library': len(library)}
 
 
 def main():
@@ -74,7 +94,7 @@ def main():
     if not args.check:
         for p, text in outputs.items():
             p.write_text(text, encoding='utf-8')
-    print(f"{'Checked' if args.check else 'Built'} {summary['screened']} screening records ({summary['high']} in the Library) and {len(outputs)} generated files.")
+    print(f"{'Checked' if args.check else 'Built'} {summary['screened']} screening records ({summary['library']} in the Library) and {len(outputs)} generated files.")
 
 
 if __name__ == '__main__':

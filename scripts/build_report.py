@@ -118,10 +118,14 @@ def build_shared(root=ROOT):
         collections.append(dict(collection, screened=len(screen), reviewed=len(metadata),
                                 inventory_range=publication_range(screen), reviewed_range=publication_range(metadata)))
         screened.extend(screen)
-        # The Library lists every high-priority screened item from every source in the same form.
+        # The Library lists every high-priority screened item from every source in the same form,
+        # except items a later full reading left out (they keep their screening record and the reason).
         for item in screen:
             sc = item.get('screening') or {}
             if sc.get('priority') != 'high':
+                continue
+            if sc.get('in_library') is False:
+                assert sc.get('library_note'), f"{cid}:{item['id']}: left out without a reason"
                 continue
             web(item['url'])
             fmt = sc.get('format') or collection['format']

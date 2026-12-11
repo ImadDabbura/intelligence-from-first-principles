@@ -22,7 +22,7 @@ class MultipleSources(unittest.TestCase):
         original = self.registry[0]
         screen = load(self.root / original['path'] / 'screening.json')['episodes']
         # Reuse a real high-priority entry under a second source: same local ID, different key.
-        self.item = copy.deepcopy(next(e for e in screen if e['screening'].get('priority') == 'high'))
+        self.item = copy.deepcopy(next(e for e in screen if e['screening'].get('priority') == 'high' and e['screening'].get('in_library') is not False))
         self.item['published_at'] = '2030-01-02'  # Synthetic fixture, never published.
         self.id = self.item['id']
         fixture = self.root / 'collections/test-lectures'
@@ -57,6 +57,18 @@ class MultipleSources(unittest.TestCase):
         self.assertIn('**In the Library:** 1 ·', sources)
         page = next(text for p, text in outputs.items() if p.suffix == '.html')
         self.assertNotIn('"episodes"', page)
+
+    def test_item_left_out_after_full_reading_stays_out(self):
+        before = build_shared(self.root)[1]
+        self.item['screening'].update(in_library=False, library_note='Synthetic: left out after a full reading.')
+        (self.root / 'collections/test-lectures/screening.json').write_text(dump({'episodes': [self.item]}))
+        data = build_shared(self.root)[1]
+        self.assertEqual(len(data['backlog']), len(before['backlog']) - 1)
+        self.assertNotIn('test-lectures:' + self.id, {b['key'] for b in data['backlog']})
+        del self.item['screening']['library_note']
+        (self.root / 'collections/test-lectures/screening.json').write_text(dump({'episodes': [self.item]}))
+        with self.assertRaisesRegex(AssertionError, 'left out without a reason'):
+            build_shared(self.root)
 
     def test_duplicate_source_is_rejected(self):
         self.registry.append(self.registry[0])

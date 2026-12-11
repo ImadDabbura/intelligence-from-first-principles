@@ -29,7 +29,18 @@
       "skip": 1,
       "insufficient_information": 1
     },
-    "publisher_reference_comments_recovered": 4
+    "publisher_reference_comments_recovered": 4,
+    "library_selection": {
+      "as_of": "2026-12-11",
+      "basis": "Full-transcript reading of the 127 high-priority uploads, completed 26 October 2026",
+      "full_reading": {
+        "core": 53,
+        "worthwhile": 60,
+        "selected_passages": 14
+      },
+      "in_library": 47,
+      "left_out": 80
+    }
   },
   "methodology": {
     "profile": "Strong-math AI scientist studying the nature and mathematical anatomy of intelligence, broadly across learning paradigms.",
@@ -293,7 +304,10 @@
           "00:38:26 262,144 rules and the island of open-endedness"
         ],
         "transcript_question": "What mechanisms and controls distinguish useful evolutionary accumulation from critic bias and hand-designed substrate effects?",
-        "caveat": "publisher framing; unverified; The FER account and extrapolation to intelligence remain hypotheses."
+        "caveat": "publisher framing; unverified; The FER account and extrapolation to intelligence remain hypotheses.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -1047,7 +1061,10 @@
           "00:08:38 Four levels of recursive self-improvement"
         ],
         "transcript_question": "What held-out evidence distinguishes harness optimisation, reward hacking and improvement of the improvement process?",
-        "caveat": "publisher framing; unverified; The publisher explicitly says better-improver status was not established."
+        "caveat": "publisher framing; unverified; The publisher explicitly says better-improver status was not established.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -1263,7 +1280,9 @@
           "30:50 Bayesian prediction in one forward pass"
         ],
         "transcript_question": "What prior and exchangeability assumptions support the posterior approximation, and where does it fail under shift or intervention?",
-        "caveat": "publisher framing; unverified; Synthetic causal priors do not automatically establish causal identification."
+        "caveat": "publisher framing; unverified; Synthetic causal priors do not automatically establish causal identification.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -1583,7 +1602,10 @@
           "1:32:01 Control theory versus reinforcement learning"
         ],
         "transcript_question": "Which comparisons and formal assumptions support the case that prior constraints beat additional data or reward optimisation?",
-        "caveat": "publisher framing; unverified; Sweeping criticism of model categories and theories needs contextual qualification."
+        "caveat": "publisher framing; unverified; Sweeping criticism of model categories and theories needs contextual qualification.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -1790,7 +1812,10 @@
           "00:05:02 World models: dynamics, policy and one clock"
         ],
         "transcript_question": "When does jointly trained video-action modelling transfer to real policies, and how is ranking fidelity measured?",
-        "caveat": "publisher framing; unverified; Paid partnership; ranking fidelity may fail under policy distribution shift."
+        "caveat": "publisher framing; unverified; Paid partnership; ranking fidelity may fail under policy distribution shift.",
+        "full_reading": "selected_passages",
+        "in_library": false,
+        "library_note": "The full reading found only selected passages worth studying; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -1946,7 +1971,10 @@
           "00:39:59 Flow matching, FSQ and the new codec"
         ],
         "transcript_question": "How do representation and streaming choices cause the reported failure modes, and what ablations support their remedies?",
-        "caveat": "publisher framing; unverified; Paid partnership; deployed utility and architectural explanation are different claims."
+        "caveat": "publisher framing; unverified; Paid partnership; deployed utility and architectural explanation are different claims.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -2111,7 +2139,10 @@
           "01:23:37 Can the AI scientist cheat? Goodharting the judge"
         ],
         "transcript_question": "How do held-out tasks and rubrics distinguish faithful replication and question selection from reproducing surface results?",
-        "caveat": "publisher framing; unverified; Replication gains do not by themselves demonstrate creativity."
+        "caveat": "publisher framing; unverified; Replication gains do not by themselves demonstrate creativity.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -2605,7 +2636,9 @@
           "01:02:55 Why steering falls off the manifold"
         ],
         "transcript_question": "What causal interventions support manifold structure rather than an artefact of representation analysis?",
-        "caveat": "publisher framing; unverified; SAEs fracturing concepts and shared geometry are claims to test."
+        "caveat": "publisher framing; unverified; SAEs fracturing concepts and shared geometry are claims to test.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -3181,7 +3214,9 @@
           "00:21:21 How deep networks recover hidden hierarchies"
         ],
         "transcript_question": "Under what data-generation assumptions does depth recover coarse variables and latent prediction reduce sample complexity?",
-        "caveat": "publisher framing; unverified; Toy hierarchical models may not transfer intact to natural data."
+        "caveat": "publisher framing; unverified; Toy hierarchical models may not transfer intact to natural data.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -3365,7 +3400,10 @@
           "00:55:45 The Paper"
         ],
         "transcript_question": "How does the belief intervention isolate reward seeking from alternative behavioural explanations?",
-        "caveat": "publisher framing; unverified; The o3 evidence concerns an intermediate checkpoint without safety training."
+        "caveat": "publisher framing; unverified; The o3 evidence concerns an intermediate checkpoint without safety training.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -3793,7 +3831,10 @@
           "00:04:11 StochasticGoose: a preview win, then the hardened games"
         ],
         "transcript_question": "Which components enable learning unseen game rules rather than exploiting familiar priors or scoring conventions?",
-        "caveat": "publisher framing; unverified; Sponsor disclosure and leaderboard claims need careful metric interpretation."
+        "caveat": "publisher framing; unverified; Sponsor disclosure and leaderboard claims need careful metric interpretation.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -3992,7 +4033,10 @@
           "00:34:43 Thermodynamic computing: when noise is the computation"
         ],
         "transcript_question": "What computation and uncertainty distribution does the hardware implement, and what limits its efficiency or accuracy?",
-        "caveat": "publisher framing; unverified; The thermodynamic segment is narrower than the title; production costs were paid by Normal Computing."
+        "caveat": "publisher framing; unverified; The thermodynamic segment is narrower than the title; production costs were paid by Normal Computing.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -4202,7 +4246,9 @@
           "00:30:20 Ruthless empiricism: ablations and 100x in data"
         ],
         "transcript_question": "Which ablations isolate symmetry, data and architecture contributions, and what scientific questions remain outside the predictor?",
-        "caveat": "publisher framing; unverified; Claims of solved folding and drug-target failure need precise scope; sponsor disclosure concerns differ across the description."
+        "caveat": "publisher framing; unverified; Claims of solved folding and drug-target failure need precise scope; sponsor disclosure concerns differ across the description.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -4683,7 +4729,9 @@
           "01:04:39 Conformal prediction, e-values, and anytime inference"
         ],
         "transcript_question": "How do inference guarantees and incentive design interact in a functioning collective intelligence system?",
-        "caveat": "publisher framing; unverified; Broad claims about AGI and missing error bars require precise interpretation."
+        "caveat": "publisher framing; unverified; Broad claims about AGI and missing error bars require precise interpretation.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -4970,7 +5018,10 @@
           "00:14:20 MAP-Elites and Quality-Diversity: Shinka's Evolutionary Architecture"
         ],
         "transcript_question": "Which parts actually co-evolve tasks, and which reported gains remain optimisation of fixed human objectives?",
-        "caveat": "publisher framing; unverified; The vision of open-ended science may exceed current demonstrated implementation."
+        "caveat": "publisher framing; unverified; The vision of open-ended science may exceed current demonstrated implementation.",
+        "full_reading": "core",
+        "in_library": false,
+        "library_note": "Rated core, but the longer episode with Lange on the same topic (“Can AI Improve Itself?”) is in the Library."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -5404,7 +5455,10 @@
           "00:33:15 Mathematical Proof: Blocking Symbiosis Stops Life"
         ],
         "transcript_question": "What is proved or experimentally shown about ancestry depth, and which substrate conditions are necessary for the phase transition?",
-        "caveat": "publisher framing; unverified; Publisher explicitly flags engineered tape boundaries, SUBLEQ counterexamples and extrapolation from replication to intelligence."
+        "caveat": "publisher framing; unverified; Publisher explicitly flags engineered tape boundaries, SUBLEQ counterexamples and extrapolation from replication to intelligence.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -5565,7 +5619,10 @@
           "00:12:55 Energy-Based Models & Test-Time Training"
         ],
         "transcript_question": "What operational tests or model-selection assumptions distinguish internal planning from equivalent lookup behaviour?",
-        "caveat": "publisher framing; unverified; Policy equivalence does not settle agency; olfactory origins are presented as a proposal."
+        "caveat": "publisher framing; unverified; Policy equivalence does not settle agency; olfactory origins are presented as a proposal.",
+        "full_reading": "selected_passages",
+        "in_library": false,
+        "library_note": "The full reading found only selected passages worth studying; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -6099,7 +6156,10 @@
           "00:35:50 Scaling Bayesian Inference & Architecture Design"
         ],
         "transcript_question": "How are object models composed, acquired and updated while preserving calibrated uncertainty and tractable inference?",
-        "caveat": "publisher framing; unverified; Biological Bayes optimality and proposed robotic competence require supporting evidence."
+        "caveat": "publisher framing; unverified; Biological Bayes optimality and proposed robotic competence require supporting evidence.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -6228,7 +6288,9 @@
           "00:36:39 How Mice Plan: Vicarious Trial & Error"
         ],
         "transcript_question": "Which experiments distinguish counterfactual modelling from simpler learned behaviour, and how do they support the evolutionary sequence?",
-        "caveat": "publisher framing; unverified; The account synthesises several fields; language-model incapacity claims may depend on system scope."
+        "caveat": "publisher framing; unverified; The account synthesises several fields; language-model incapacity claims may depend on system scope.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -6874,7 +6936,9 @@
           "00:26:48 2-Categories & Weight Sharing Theory"
         ],
         "transcript_question": "Which categorical constructions yield implementable inductive biases and demonstrable algorithmic generalisation gains?",
-        "caveat": "publisher framing; unverified; Unification language and the Hopf-fibration analogy require careful mathematical reconstruction."
+        "caveat": "publisher framing; unverified; Unification language and the Hopf-fibration analogy require careful mathematical reconstruction.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -7196,7 +7260,10 @@
           "00:47:18 Deriving Transformers from First Principles"
         ],
         "transcript_question": "What assumptions make coding-rate objectives yield transformer operations, and how are theoretical guarantees separated from empirical claims?",
-        "caveat": "publisher framing; unverified; YouTube removed 33:45 from the original; RSS chapters refer to the longer cut and timestamps are not interchangeable."
+        "caveat": "publisher framing; unverified; YouTube removed 33:45 from the original; RSS chapters refer to the longer cut and timestamps are not interchangeable.",
+        "full_reading": "core",
+        "in_library": false,
+        "library_note": "Rated core, but Yi Ma’s own lecture and paper on the same topic are in the Library."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -7439,7 +7506,10 @@
           "00:20:41 - Predicate Invention & Learning New Concepts"
         ],
         "transcript_question": "How does predicate invention work, and under what conditions does the deductive mode preserve soundness while learning representations?",
-        "caveat": "publisher framing; unverified; No-hallucination and unification claims may depend on restrictive assumptions."
+        "caveat": "publisher framing; unverified; No-hallucination and unification claims may depend on restrictive assumptions.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -7675,7 +7745,10 @@
           "00:29:12 - Technical Deep Dive: CTM Architecture"
         ],
         "transcript_question": "What temporal synchronisation mechanism produces adaptive computation, and which experiments isolate it from recurrent baselines?",
-        "caveat": "publisher framing; unverified; Spiral and maze analogies may overstate understanding differences."
+        "caveat": "publisher framing; unverified; Spiral and maze analogies may overstate understanding differences.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -8264,7 +8337,10 @@
           "00:40:00 Functionalism and consciousness"
         ],
         "transcript_question": "What connects replication and merging to intelligence, and which parts are experimental results versus functionalist interpretation?",
-        "caveat": "publisher framing; unverified; Computation-as-life claims exceed what engineered code substrates alone establish."
+        "caveat": "publisher framing; unverified; Computation-as-life claims exceed what engineered code substrates alone establish.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -9005,7 +9081,10 @@
           "Natural Language Shift [00:12:35]"
         ],
         "transcript_question": "How do natural-language candidates and verifier errors alter search efficiency and generalisation compared with executable programs?",
-        "caveat": "publisher framing; unverified; Expressiveness and epistemic-tree claims need operational definitions; public-leaderboard results may not generalise."
+        "caveat": "publisher framing; unverified; Expressiveness and epistemic-tree claims need operational definitions; public-leaderboard results may not generalise.",
+        "full_reading": "selected_passages",
+        "in_library": false,
+        "library_note": "The full reading found only selected passages worth studying; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -9270,7 +9349,9 @@
           "[01:13:21] The Elegance of Bayesian Inference"
         ],
         "transcript_question": "Which priors, optimisation assumptions and complexity notions make larger models generalise better?",
-        "caveat": "publisher framing; unverified; Scaling claims may depend on compute-optimal regimes and selected model/data assumptions."
+        "caveat": "publisher framing; unverified; Scaling claims may depend on compute-optimal regimes and selected model/data assumptions.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -10171,7 +10252,10 @@
           "[00:25:25] - How Do You Measure the Quality of a World Model?"
         ],
         "transcript_question": "How are persistence, action-conditioned dynamics and transfer to real agents evaluated independently of visual plausibility?",
-        "caveat": "publisher framing; unverified; Promotional language about learning reality and reliable memory may overstate limited-horizon performance."
+        "caveat": "publisher framing; unverified; Promotional language about learning reality and reliable memory may overstate limited-horizon performance.",
+        "full_reading": "selected_passages",
+        "in_library": false,
+        "library_note": "The full reading found only selected passages worth studying; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -10361,7 +10445,10 @@
           "00:23:56 How Thermodynamic Computers Actually Work"
         ],
         "transcript_question": "Which distribution, mixing-time assumptions and measured energy costs support the proposed sampling advantage?",
-        "caveat": "publisher framing; unverified; Projected wafer efficiency and derivation of social inevitability from thermodynamics are separate, unverified claims."
+        "caveat": "publisher framing; unverified; Projected wafer efficiency and derivation of social inevitability from thermodynamics are separate, unverified claims.",
+        "full_reading": "selected_passages",
+        "in_library": false,
+        "library_note": "The full reading found only selected passages worth studying; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -10653,7 +10740,9 @@
           "00:56:44 Main Interview: Deception and Evolvability"
         ],
         "transcript_question": "What controlled comparisons distinguish path-dependent evolvability from output equivalence, optimisation bias or human selection effects?",
-        "caveat": "publisher framing; unverified; FER is a hypothesis; publisher flags internal repetition and recommends the main interview from 47:58."
+        "caveat": "publisher framing; unverified; FER is a hypothesis; publisher flags internal repetition and recommends the main interview from 47:58.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -11534,7 +11623,9 @@
           "00:39:11 Problem Representation: Direct Solutions, Constructors, and Search Algorithms"
         ],
         "transcript_question": "How do evaluator design and search representation change discoveries, and what exactly is established by the matrix-multiplication result?",
-        "caveat": "publisher framing; unverified; Record, arithmetic-domain and generalisation claims require precise reconstruction; human problem/evaluator design remains central."
+        "caveat": "publisher framing; unverified; Record, arithmetic-domain and generalisation claims require precise reconstruction; human problem/evaluator design remains central.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -11642,7 +11733,10 @@
           "00:19:14 Class Balance, VICReg, and Unifying Representation Learning"
         ],
         "transcript_question": "Under what label-relationship assumptions does the objective equivalence hold, and what transfers to representation quality or generalisation?",
-        "caveat": "publisher framing; unverified; Narrow discriminative results do not establish that pretraining is unnecessary for generation."
+        "caveat": "publisher framing; unverified; Narrow discriminative results do not establish that pretraining is unnecessary for generation.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -11797,7 +11891,10 @@
           "00:41:00 Reward functions and the impossibility of alignment"
         ],
         "transcript_question": "What assumptions create belief-reward nonidentifiability, and which interventions or priors could resolve it?",
-        "caveat": "publisher framing; unverified; An identification obstruction need not imply impossibility of every form of alignment."
+        "caveat": "publisher framing; unverified; An identification obstruction need not imply impossibility of every form of alignment.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -11986,7 +12083,9 @@
           "[00:30:43] 2.2 Wake-Sleep Learning and DreamCoder Architecture"
         ],
         "transcript_question": "How do learned libraries or in-context programs alter search complexity, and when are induction and transduction complementary?",
-        "caveat": "publisher framing; unverified; Program interpretability and benchmark success do not automatically establish human-like abstraction."
+        "caveat": "publisher framing; unverified; Program interpretability and benchmark success do not automatically establish human-like abstraction.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -12764,7 +12863,10 @@
           "gradient descent cannot learn discrete algorithms"
         ],
         "transcript_question": "What assumptions support the gradient-descent limitation, and how might neural interpreters or active experiments change it?",
-        "caveat": "publisher framing; unverified; A categorical inability claim may refer to specific training regimes rather than impossibility in general."
+        "caveat": "publisher framing; unverified; A categorical inability claim may refer to specific training regimes rather than impossibility in general.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -12921,7 +13023,10 @@
           "00:20:30 Long T5 Architecture and Pre-Training Recipe"
         ],
         "transcript_question": "Which adaptation, data and voting components account for gains, and how is novelty separated from task-family reuse?",
-        "caveat": "publisher framing; unverified; Incomplete pipeline disclosure limits reproducibility and high-score interpretation."
+        "caveat": "publisher framing; unverified; Incomplete pipeline disclosure limits reproducibility and high-score interpretation.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -13143,7 +13248,10 @@
           "00:58:09 GSM-Symbolic: Exposing LLM Reasoning Fragility"
         ],
         "transcript_question": "Which perturbations preserve semantics, and what alternative causes explain variance besides absence of reasoning?",
-        "caveat": "publisher framing; unverified; Cross-entropy training does not alone substantiate every impossibility claim in the description."
+        "caveat": "publisher framing; unverified; Cross-entropy training does not alone substantiate every impossibility claim in the description.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -13347,7 +13455,10 @@
           "00:03:25 Influence Functions and Distributed Knowledge Analysis"
         ],
         "transcript_question": "How do attribution and dynamic adversarial evaluation distinguish robust procedural learning from brittle benchmark performance?",
-        "caveat": "publisher framing; unverified; YouTube prose visibly ends mid-thought, but detailed chapters and RSS supply meaningful scope."
+        "caveat": "publisher framing; unverified; YouTube prose visibly ends mid-thought, but detailed chapters and RSS supply meaningful scope.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -13580,7 +13691,10 @@
           "chain-of-thought reasoning in discrete tokens is fundamentally the wrong approach"
         ],
         "transcript_question": "What evidence supports continuous concepts or explicit state over token-based search, apart from speculation about o3?",
-        "caveat": "publisher framing; unverified; Overlaps index 79's algorithm; o3 internals are explicitly speculative rather than disclosed architecture."
+        "caveat": "publisher framing; unverified; Overlaps index 79's algorithm; o3 internals are explicitly speculative rather than disclosed architecture.",
+        "full_reading": "selected_passages",
+        "in_library": false,
+        "library_note": "The full reading found only selected passages worth studying; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -13892,7 +14006,9 @@
           "[00:02:45] 1.2 Representation collapse in transformers"
         ],
         "transcript_question": "Which collapse bounds depend on length, precision and attention assumptions, and which modifications actually avoid them?",
-        "caveat": "publisher framing; unverified; Asymptotic or finite-precision limits should not be conflated with all practical reasoning failures."
+        "caveat": "publisher framing; unverified; Asymptotic or finite-precision limits should not be conflated with all practical reasoning failures.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -14089,7 +14205,9 @@
           "[00:11:50] 1.3 DiscoPOP: Non-convex loss function for noisy data"
         ],
         "transcript_question": "Why does the discovered nonconvex loss help, and does it transfer beyond the search tasks and evaluator?",
-        "caveat": "publisher framing; unverified; Improving a training loss is narrower than recursively improving general intelligence."
+        "caveat": "publisher framing; unverified; Improving a training loss is narrower than recursively improving general intelligence.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -14233,7 +14351,9 @@
           "[00:20:25] 2.3 Gradient-Based Search Training Strategy"
         ],
         "transcript_question": "How is the latent space trained to be searchable, and what prevents composition within a single fixed latent representation?",
-        "caveat": "publisher framing; unverified; Program-manifold language need not imply recoverable symbolic programs or unrestricted composition."
+        "caveat": "publisher framing; unverified; Program-manifold language need not imply recoverable symbolic programs or unrestricted composition.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -14410,7 +14530,10 @@
           "[00:14:18] 2.1 Evolution of RL Algorithms and Mirror Learning Framework"
         ],
         "transcript_question": "What guarantees survive learning the drift function, and how does discovered clipping transfer across environments?",
-        "caveat": "publisher framing; unverified; Speedups and behavioural interpretations need baseline context; publisher sources differ on Chris Lu's affiliation."
+        "caveat": "publisher framing; unverified; Speedups and behavioural interpretations need baseline context; publisher sources differ on Chris Lu's affiliation.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -14695,7 +14818,10 @@
           "[01:02:34] 3.5 Search Tree Analysis and Entropy Distribution Patterns"
         ],
         "transcript_question": "Why do probability-threshold search and multi-view scoring improve correctness, and how well calibrated are candidate probabilities?",
-        "caveat": "publisher framing; unverified; ARC task-specific structure may explain gains without establishing unrestricted abstraction."
+        "caveat": "publisher framing; unverified; ARC task-specific structure may explain gains without establishing unrestricted abstraction.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -14894,7 +15020,10 @@
           "[00:30:51] 2.4 Evolution of Gating Mechanisms from Sigmoid to Exponential"
         ],
         "transcript_question": "How do exponential gates and matrix memory change gradient flow, capacity and computation compared with LSTM and attention?",
-        "caveat": "publisher framing; unverified; Broad reasoning-limit claims are separate from architectural results; one reference label/link appears mismatched."
+        "caveat": "publisher framing; unverified; Broad reasoning-limit claims are separate from architectural results; one reference label/link appears mismatched.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -15125,7 +15254,9 @@
           "[00:11:39] 1.3 Grokking and Adversarial Robustness"
         ],
         "transcript_question": "How does evolution of linear regions explain delayed robustness, and which claims are exact versus empirical?",
-        "caveat": "publisher framing; unverified; Reference lists and chapter timestamps are uneven; geometric association alone is not a causal account."
+        "caveat": "publisher framing; unverified; Reference lists and chapter timestamps are uneven; geometric association alone is not a causal account.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -15585,7 +15716,10 @@
           "[00:23:18] 1.4 Empirical Evaluation of O1's Planning Capabilities"
         ],
         "transcript_question": "Which planning failures persist under distribution controls, and how do external verifiers change the reliability argument?",
-        "caveat": "publisher framing; unverified; The title claims a proof of inability; description actually mixes experiments with architectural hypotheses and contains uneven reference dates."
+        "caveat": "publisher framing; unverified; The title claims a proof of inability; description actually mixes experiments with architectural hypotheses and contains uneven reference dates.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -15805,7 +15939,10 @@
           "1.3 Influence Functions and Model Analysis [00:07:40]"
         ],
         "transcript_question": "How reliable are influence-function approximations, and what evidence isolates procedural synthesis from correlated training examples?",
-        "caveat": "publisher framing; unverified; Attribution does not automatically establish a complete causal mechanism or human-like reasoning."
+        "caveat": "publisher framing; unverified; Attribution does not automatically establish a complete causal mechanism or human-like reasoning.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -16163,7 +16300,10 @@
           "[01:26:02] 4.2 GFlowNets and Symbolic Computation"
         ],
         "transcript_question": "What formal assumptions separate inference from goal-directed agency, and how do GFlowNets support compositional structure?",
-        "caveat": "publisher framing; unverified; Oracle safety guarantees and compositionality claims have potentially restrictive assumptions."
+        "caveat": "publisher framing; unverified; Oracle safety guarantees and compositionality claims have potentially restrictive assumptions.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -16373,7 +16513,10 @@
           "[00:41:15] 7.3 Graph of Operators vs. Token-by-Token Code Generation"
         ],
         "transcript_question": "What makes graph-based search and reusable functions more adaptive than token generation, and how is efficiency measured?",
-        "caveat": "publisher framing; unverified; o3 results were undisclosed at recording; later reference links must not be mistaken for contemporaneous discussion."
+        "caveat": "publisher framing; unverified; o3 results were undisclosed at recording; later reference links must not be mistaken for contemporaneous discussion.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -16509,7 +16652,9 @@
           "[00:30:36] 3.4 Darwin Complete Systems and Evolutionary Search Spaces"
         ],
         "transcript_question": "How is interestingness operationalised without collapsing into another fixed objective, and what demonstrates sustained open-ended growth?",
-        "caveat": "publisher framing; unverified; Publisher claims that model judges ensure authentic novelty are stronger than the described mechanism."
+        "caveat": "publisher framing; unverified; Publisher claims that model judges ensure authentic novelty are stronger than the described mechanism.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -16678,7 +16823,9 @@
           "[01:14:26] 4.4 Mechanistic Interpretability and Activation Patching"
         ],
         "transcript_question": "Which interventions establish causally necessary circuits, and how do SAE features depend on dictionary width and activation choices?",
-        "caveat": "publisher framing; unverified; Readable features may omit or distort computation; publisher sources differ on the guest's age."
+        "caveat": "publisher framing; unverified; Readable features may omit or distort computation; publisher sources differ on the guest's age.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -16816,7 +16963,9 @@
           "Bayesian Uncertainty Estimation and Surrogate Models"
         ],
         "transcript_question": "How does the Bayesian surrogate select data, and under which task and compute comparisons does local adaptation win?",
-        "caveat": "publisher framing; unverified; The 30x wording may conflate model size with performance."
+        "caveat": "publisher framing; unverified; The 30x wording may conflate model size with performance.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -16908,7 +17057,9 @@
           "Symbolic Regression and LLM-Guided Abstraction"
         ],
         "transcript_question": "Which part of COPRA or concept-library learning produces transferable abstraction rather than search guidance alone?",
-        "caveat": "publisher framing; unverified; Formal proof success need not establish general reasoning."
+        "caveat": "publisher framing; unverified; Formal proof success need not establish general reasoning.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -17250,7 +17401,9 @@
           "first means, then covariances, then higher-order statistics"
         ],
         "transcript_question": "What assumptions guarantee LEACE erasure, and how do nonlinear or higher-order cues explain residual competence?",
-        "caveat": "publisher framing; unverified; Linear erasure may not eliminate a concept in all functional senses. RSS chapter metadata calls one implementation LISA while the description names LEACE; resolve the naming discrepancy."
+        "caveat": "publisher framing; unverified; Linear erasure may not eliminate a concept in all functional senses. RSS chapter metadata calls one implementation LISA while the description names LEACE; resolve the naming discrepancy.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -17413,7 +17566,10 @@
           "Non-IID Training Experiments on MNIST"
         ],
         "transcript_question": "How is informativeness estimated and what ablations separate selection quality from additional test-time compute?",
-        "caveat": "publisher framing; unverified; Parameter-efficiency claims require matched evaluation and compute budgets."
+        "caveat": "publisher framing; unverified; Parameter-efficiency claims require matched evaluation and compute budgets.",
+        "full_reading": "core",
+        "in_library": false,
+        "library_note": "Rated core, but Hübotter’s longer interview on the same topic (“Test-Time Adaptation: A New Frontier in AI”) is in the Library."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -17926,7 +18082,10 @@
           "Learning Capabilities in Gene Regulatory Networks"
         ],
         "transcript_question": "What experimental criteria distinguish learning and goal pursuit from passive dynamical responses in chemical and tissue systems?",
-        "caveat": "publisher framing; unverified; Agency language and medical extrapolations need separation from demonstrated experiments; YouTube and RSS chapter timing differs."
+        "caveat": "publisher framing; unverified; Agency language and medical extrapolations need separation from demonstrated experiments; YouTube and RSS chapter timing differs.",
+        "full_reading": "core",
+        "in_library": false,
+        "library_note": "Rated core, but Levin’s own talk and founding paper on the same topic are in the Library."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -18148,7 +18307,10 @@
           "VFE Optimization Techniques: Generalized Filtering vs DEM"
         ],
         "transcript_question": "Which assumptions connect Bayesian mechanics to implementable active inference, and how is epistemic value computed for planning?",
-        "caveat": "publisher framing; unverified; Universal biological framing and advantages over RL are publisher claims requiring scope checks."
+        "caveat": "publisher framing; unverified; Universal biological framing and advantages over RL are publisher claims requiring scope checks.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -18243,7 +18405,9 @@
           "Beta Distribution and Caching in Program Synthesis"
         ],
         "transcript_question": "How does decompiling amortized knowledge change library learning and search complexity, and what does it transfer to ARC?",
-        "caveat": "publisher framing; unverified; ARC applicability may be a proposal rather than a demonstrated result."
+        "caveat": "publisher framing; unverified; ARC applicability may be a proposal rather than a demonstrated result.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -18378,7 +18542,10 @@
           "Uncertainty Quantification in Large Language Models"
         ],
         "transcript_question": "Which uncertainty estimands are identifiable, and how do explicit knowledge structures address novelty and inconsistent generated claims?",
-        "caveat": "publisher framing; unverified; The chapter breadth may exceed the detail of any one proposed architecture."
+        "caveat": "publisher framing; unverified; The chapter breadth may exceed the detail of any one proposed architecture.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -18639,7 +18806,10 @@
           "Biologically Plausible Credit Assignment Methods"
         ],
         "transcript_question": "How do the alternative credit-assignment rules work, and what evidence links substrate dependence to learning efficiency or continual adaptation?",
-        "caveat": "publisher framing; unverified; Energy and generative-performance comparisons require matched baselines; biological plausibility is not equivalence to brains."
+        "caveat": "publisher framing; unverified; Energy and generative-performance comparisons require matched baselines; biological plausibility is not equivalence to brains.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -18844,7 +19014,10 @@
           "Value-Centric vs Program-Centric Abstraction"
         ],
         "transcript_question": "Do the task-familiarity counterexamples isolate compositional generalization, and how would the proposed hybrid acquire abstractions?",
-        "caveat": "publisher framing; unverified; Claims about scaling impossibility and the Kaleidoscope Hypothesis are not established by isolated failures."
+        "caveat": "publisher framing; unverified; Claims about scaling impossibility and the Kaleidoscope Hypothesis are not established by isolated failures.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -19346,7 +19519,9 @@
           "Subjective Nature of Interestingness and Learnability"
         ],
         "transcript_question": "How are novelty and learnability jointly defined so that a system remains open-ended without degenerating into noise?",
-        "caveat": "publisher framing; unverified; Open-endedness depends on the observer and may not imply unbounded capability growth."
+        "caveat": "publisher framing; unverified; Open-endedness depends on the observer and may not imply unbounded capability growth.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -19868,7 +20043,10 @@
           "the \"sandwiching protocol\""
         ],
         "transcript_question": "When does debate improve truth rather than persuasion, and how do information access and judge capability affect the result?",
-        "caveat": "publisher framing; unverified; Benchmarked oversight improvements may not transfer to deceptive or much stronger systems."
+        "caveat": "publisher framing; unverified; Benchmarked oversight improvements may not transfer to deceptive or much stronger systems.",
+        "full_reading": "selected_passages",
+        "in_library": false,
+        "library_note": "The full reading found only selected passages worth studying; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -20393,7 +20571,10 @@
           "Evidence from decorticated animals and hydranencephalic children"
         ],
         "transcript_question": "How does the evidence distinguish affective consciousness from behavior, and what is the precise link from homeostasis to learning and agency?",
-        "caveat": "publisher framing; unverified; Clinical observations and free-energy interpretation are separate evidential layers."
+        "caveat": "publisher framing; unverified; Clinical observations and free-energy interpretation are separate evidential layers.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -20731,7 +20912,10 @@
           "Challenges in mapping AI-generated actions to real-world robotic actions"
         ],
         "transcript_question": "What identifies a consistent latent action from unlabeled video, and how is that action grounded in a robot control space?",
-        "caveat": "publisher framing; unverified; The description calls the component VQE while the linked reference is VQ-VAE; resolve terminology."
+        "caveat": "publisher framing; unverified; The description calls the component VQE while the linked reference is VQ-VAE; resolve terminology.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -21223,7 +21407,10 @@
           "Analogical Reasoning and Compression"
         ],
         "transcript_question": "How do compression or ordered program search lead to transferable reasoning under finite computational budgets?",
-        "caveat": "publisher framing; unverified; Historical priority rhetoric and practical tractability need separate treatment."
+        "caveat": "publisher framing; unverified; Historical priority rhetoric and practical tractability need separate treatment.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -21558,7 +21745,9 @@
           "Data Modeling: Predicting Predictions from Training Data"
         ],
         "transcript_question": "When do datamodels faithfully predict data interventions, and how do adversarial-feature experiments distinguish real signals from artifacts?",
-        "caveat": "publisher framing; unverified; Attribution approximations and dataset-dependent feature claims need their assumptions exposed."
+        "caveat": "publisher framing; unverified; Attribution approximations and dataset-dependent feature claims need their assumptions exposed.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -21914,7 +22103,10 @@
           "Detecting overfitting without holdout sets"
         ],
         "transcript_question": "Under what assumptions does n-gram agreement reveal overfitting without holdouts, and when does the descriptive model fail?",
-        "caveat": "publisher framing; unverified; Behavioral fit to n-grams does not prove the model implements an n-gram mechanism."
+        "caveat": "publisher framing; unverified; Behavioral fit to n-grams does not prove the model implements an n-gram mechanism.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -22461,7 +22653,10 @@
           "LLM Modulo framework"
         ],
         "transcript_question": "Which planning failures survive controlled task variations, and how does external verification alter search and correctness guarantees?",
-        "caveat": "publisher framing; unverified; RSS explicitly warns baked-in MP3 chapters were hallucinated; use corrected publisher chapters and verify later."
+        "caveat": "publisher framing; unverified; RSS explicitly warns baked-in MP3 chapters were hallucinated; use corrected publisher chapters and verify later.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -23320,7 +23515,10 @@
           "by generating many Python programs"
         ],
         "transcript_question": "How are candidates generated, filtered and repaired, and what do controlled ARC evaluations show about novel abstraction versus search volume?",
-        "caveat": "publisher framing; unverified; Public-set scores are not comparable to private leaderboard results without protocol checks."
+        "caveat": "publisher framing; unverified; Public-set scores are not comparable to private leaderboard results without protocol checks.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -23704,7 +23902,10 @@
           "doing additional fine-tuning at test-time"
         ],
         "transcript_question": "How does task generation and test-time tuning yield transferable abstractions, and what priors or evaluation leakage enter the reported scores?",
-        "caveat": "publisher framing; unverified; Publisher corrects ARC year and score comparability; its use of active inference for fine-tuning may differ from FEP terminology."
+        "caveat": "publisher framing; unverified; Publisher corrects ARC year and score comparability; its use of active inference for fine-tuning may differ from FEP terminology.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -23912,7 +24113,10 @@
           "discrete stochastic dynamical systems"
         ],
         "transcript_question": "What assumptions define controllability and reachability, and how do formal guarantees relate to finite token prompts in real models?",
-        "caveat": "publisher framing; unverified; Surprising reachability claims may rely on idealized attention or probability assumptions."
+        "caveat": "publisher framing; unverified; Surprising reachability claims may rely on idealized attention or probability assumptions.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -24066,7 +24270,9 @@
           "Variational inference"
         ],
         "transcript_question": "How are surprise, variational free energy and action objectives distinguished, and what assumptions turn persistence into agency?",
-        "caveat": "publisher framing; unverified; A unifying principle must be separated from claims about every biological system."
+        "caveat": "publisher framing; unverified; A unifying principle must be separated from claims about every biological system.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -24424,7 +24630,10 @@
           "using monads to develop a more principled, algebraic approach"
         ],
         "transcript_question": "What constraints do the categorical constructions impose on learning architectures, and which improve generalization or compositional reasoning?",
-        "caveat": "publisher framing; unverified; Formal composability need not imply interpretability or human-like reasoning; Turing-limit claims need architectural qualifications."
+        "caveat": "publisher framing; unverified; Formal composability need not imply interpretability or human-like reasoning; Turing-limit claims need architectural qualifications.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -24539,7 +24748,9 @@
           "Reward-free curricula for training robust world models"
         ],
         "transcript_question": "How does minimax regret select environments without task rewards, and which OOD gains depend on learned dynamics?",
-        "caveat": "publisher framing; unverified; General-agent framing may exceed the tested environment families."
+        "caveat": "publisher framing; unverified; General-agent framing may exceed the tested environment families.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -25597,7 +25808,10 @@
           "Why Deep Neural Networks Work: Spline Theory"
         ],
         "transcript_question": "What does spline or manifold theory explain about trainability and generalization, and where do these accounts demonstrably break down?",
-        "caveat": "publisher framing; unverified; One chapter is literally labeled unknown topic; theoretical interpretations remain distinct from empirical success."
+        "caveat": "publisher framing; unverified; One chapter is literally labeled unknown topic; theoretical interpretations remain distinct from empirical success.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -25836,7 +26050,10 @@
           "Marginalisation to Abstraction"
         ],
         "transcript_question": "How does marginalization produce useful abstraction, and how can online structure learning alter an agent’s generative model safely?",
-        "caveat": "publisher framing; unverified; Engineering demonstrations and broad automated-engineer aspirations should be assessed separately."
+        "caveat": "publisher framing; unverified; Engineering demonstrations and broad automated-engineer aspirations should be assessed separately.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -25980,7 +26197,10 @@
           "Incorporating core knowledge constraints the space of possible generative models"
         ],
         "transcript_question": "Which assumptions justify the free-energy derivation, and how are core priors learned or supplied in the demonstrated tasks?",
-        "caveat": "publisher framing; unverified; Claims of human-level learning, explainability and safety are stronger than a mathematical formulation alone supports."
+        "caveat": "publisher framing; unverified; Claims of human-level learning, explainability and safety are stronger than a mathematical formulation alone supports.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -26154,7 +26374,9 @@
           "Techniques like 'activation patching' substitute activations to determine necessity and sufficiency."
         ],
         "transcript_question": "Which interventions establish circuit necessity and sufficiency, and how do grokking and superposition alter the proposed explanation?",
-        "caveat": "publisher framing; unverified; Small-model circuits may not scale; YouTube and RSS chapter timings differ substantially."
+        "caveat": "publisher framing; unverified; Small-model circuits may not scale; YouTube and RSS chapter timings differ substantially.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -26718,7 +26940,9 @@
           "Reporting instance-level failures rather than just aggregate accuracy"
         ],
         "transcript_question": "How does ConceptARC vary underlying concepts to distinguish abstraction from shortcuts, and what conclusions survive instance-level analysis?",
-        "caveat": "publisher framing; unverified; Publisher corrects a claimed GPT-4 60% ARC score to davinci3 around 10% and notes non-reproduction; RSS has a malformed timestamp."
+        "caveat": "publisher framing; unverified; Publisher corrects a claimed GPT-4 60% ARC score to davinci3 around 10% and notes non-reproduction; RSS has a malformed timestamp.",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -27048,7 +27272,10 @@
           "goal-directed behavior mathematically falling out of FEP in a particular regime"
         ],
         "transcript_question": "What assumptions define the goal-directed regime, and do Markov blankets capture operational closure or only statistical dependencies?",
-        "caveat": "publisher framing; unverified; The account is sympathetic to FEP and critical of enactivists; chapter maps differ between publisher formats."
+        "caveat": "publisher framing; unverified; The account is sympathetic to FEP and critical of enactivists; chapter maps differ between publisher formats.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -27231,7 +27458,10 @@
           "one network altering another network's connections"
         ],
         "transcript_question": "How do fast-weight programming and adversarial curiosity operate, and which components transfer to modern generalizing agents?",
-        "caveat": "publisher framing; unverified; Historical first-invention claims and safety optimism are separate from the technical mechanisms."
+        "caveat": "publisher framing; unverified; Historical first-invention claims and safety optimism are separate from the technical mechanisms.",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -27385,7 +27615,10 @@
           "Markov Blankets"
         ],
         "transcript_question": "Which dynamical assumptions permit the claimed free-energy description, and how are the listed technical critiques answered?",
-        "caveat": "publisher framing; unverified; Publisher equates free energy and surprise loosely and makes universal persistence claims; company applications may be promotional."
+        "caveat": "publisher framing; unverified; Publisher equates free energy and surprise loosely and makes universal persistence claims; company applications may be promotional.",
+        "full_reading": "selected_passages",
+        "in_library": false,
+        "library_note": "The full reading found only selected passages worth studying; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -29877,7 +30110,9 @@
         ],
         "transcript_question": "Which experimental results distinguish compositional world representations from shortcut learning and linguistic mimicry?",
         "caveat": "Publisher framing unverified. Competence claims require scrutiny of task design; RSS timestamps differ slightly.",
-        "id": "fhn6ZtD6XeE"
+        "id": "fhn6ZtD6XeE",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -30194,7 +30429,10 @@
         ],
         "transcript_question": "How do Markov blankets and belief sharing yield measurable collective intelligence across scales?",
         "caveat": "Publisher framing unverified. Universality, cancer, and moral claims are hypotheses or interpretations; two chapter lists give slightly different timings.",
-        "id": "V_VXOdf1NMw"
+        "id": "V_VXOdf1NMw",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -31233,7 +31471,9 @@
         ],
         "transcript_question": "How do language and program representations shift meta-learned task preferences, including performance losses on control distributions?",
         "caveat": "Publisher framing unverified. Human-like generalization does not by itself establish value alignment.",
-        "id": "VvXfK-Qle-Y"
+        "id": "VvXfK-Qle-Y",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -31892,7 +32132,10 @@
         ],
         "transcript_question": "Why does compression disproportionately change performance on rare examples, and what can simplification reveal about representations?",
         "caveat": "Publisher framing unverified. Hardware-lottery prose explicitly refers viewers to a previous interview; it is not the main promise here.",
-        "id": "7oJui4eSCoY"
+        "id": "7oJui4eSCoY",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -32031,7 +32274,10 @@
         ],
         "transcript_question": "Does algorithmic prompting induce reusable algorithms that extrapolate, or merely improve performance within demonstrated task structures?",
         "caveat": "Publisher framing unverified. Reported improvements need task, baseline, and generalization limits examined.",
-        "id": "80i6D2TJdQ4"
+        "id": "80i6D2TJdQ4",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -32425,7 +32671,10 @@
         ],
         "transcript_question": "How is the metric jointly identified with geodesic dynamics, and what explains improved prediction over fixed metrics?",
         "caveat": "Publisher framing unverified. Specific application is cell morphology; broader transfer is an open question.",
-        "id": "24u6CTV4t1k"
+        "id": "24u6CTV4t1k",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -32495,7 +32744,10 @@
         ],
         "transcript_question": "Under which assumptions do contrastive and noncontrastive objectives recover spectral embeddings, and how does augmentation select invariances?",
         "caveat": "Publisher framing unverified. The description misspells the paper title as Non-Contravention; mathematical scope needs checking in the transcript.",
-        "id": "9dLd6n9yT8U"
+        "id": "9dLd6n9yT8U",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -32671,7 +32923,9 @@
         ],
         "transcript_question": "How do categorical structure and graph propagation enable reusable algorithmic reasoning while controlling oversquashing?",
         "caveat": "Publisher framing unverified. References span more topics than a single interview may develop.",
-        "id": "1lkdWduuN14"
+        "id": "1lkdWduuN14",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -32977,7 +33231,10 @@
         ],
         "transcript_question": "What task controls isolate pragmatic inference from prompt misunderstanding or missing linguistic knowledge?",
         "caveat": "Publisher framing unverified. Results apply to tested models and prompts, not an established permanent limitation.",
-        "id": "5Yd28ssDutA"
+        "id": "5Yd28ssDutA",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -33483,7 +33740,10 @@
         ],
         "transcript_question": "How do population diversity and novelty objectives prevent premature convergence and enable sustained discovery?",
         "caveat": "Publisher framing unverified. Creativity and interestingness may remain partly subjective criteria.",
-        "id": "iqkkkA9dtY0"
+        "id": "iqkkkA9dtY0",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -34333,7 +34593,10 @@
         ],
         "transcript_question": "Which local learning rules produce robust global organization, and how is emergence formalized across discrete and continuous scales?",
         "caveat": "Publisher framing unverified. Strong emergence and digital-physics claims must be distinguished from demonstrated automata behavior.",
-        "id": "MDt2e8XtUcA"
+        "id": "MDt2e8XtUcA",
+        "full_reading": "selected_passages",
+        "in_library": false,
+        "library_note": "The full reading found only selected passages worth studying; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -34901,7 +35164,10 @@
         ],
         "transcript_question": "How do diffusion geometry and aggregation constrain expressivity, and which rewiring or subgraph methods remove bottlenecks?",
         "caveat": "Publisher framing unverified. The proposed unification of all architectures as diffusion may have qualifications.",
-        "id": "jAGIuobLp60"
+        "id": "jAGIuobLp60",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -35351,7 +35617,10 @@
         ],
         "transcript_question": "How do basis placement and architectural priors alter approximation bounds and permit extrapolation in specific symmetry domains?",
         "caveat": "Publisher framing unverified. Statements that networks only extrapolate with explicit priors depend on the definition of extrapolation.",
-        "id": "ZaOp1KNhpUQ"
+        "id": "ZaOp1KNhpUQ",
+        "full_reading": "selected_passages",
+        "in_library": false,
+        "library_note": "The full reading found only selected passages worth studying; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -35648,7 +35917,9 @@
         ],
         "transcript_question": "How can distributional evidence learn truth-conditional representations, and what grounding assumptions resolve vagueness?",
         "caveat": "Publisher framing unverified. The claim describes the thesis model; interview depth and limitations remain to establish.",
-        "id": "dhM0_EKLg9k"
+        "id": "dhM0_EKLg9k",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -35723,7 +35994,10 @@
         ],
         "transcript_question": "Which assumptions about stochastic dynamics and boundaries permit an FEP account of cognition across timescales?",
         "caveat": "Publisher framing unverified. Universality and consciousness implications must be separated from the formal result.",
-        "id": "xKQ-F2-o8uM"
+        "id": "xKQ-F2-o8uM",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -36126,7 +36400,9 @@
         ],
         "transcript_question": "How does flow matching turn reward into diverse samples, and how can that support causal graph and category learning?",
         "caveat": "Publisher framing unverified. Claims about unlocking abstract reasoning are prospective, not established by sampling performance alone.",
-        "id": "M49TMqK5uCE"
+        "id": "M49TMqK5uCE",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -36253,7 +36529,9 @@
         ],
         "transcript_question": "Which definitions of interpolation remain meaningful in high dimensions, and how do local affine regions support useful generalization?",
         "caveat": "Publisher framing unverified. YouTube and RSS chapter timings materially conflict; claims equating all networks to linear compositions need careful scope.",
-        "id": "86ib0sfdFtw"
+        "id": "86ib0sfdFtw",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -36446,7 +36724,10 @@
         ],
         "transcript_question": "Which symmetries should be imposed or learned, and when do invariance assumptions damage generalization or reasoning?",
         "caveat": "Publisher framing unverified. The blueprint is broad; applicability depends on the domain and symmetry assumptions.",
-        "id": "bIZB1hIJ4u8"
+        "id": "bIZB1hIJ4u8",
+        "full_reading": "core",
+        "in_library": false,
+        "library_note": "Rated core, but Bronstein’s own lecture and blueprint talk on the same topic are in the Library."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -36518,7 +36799,9 @@
         ],
         "transcript_question": "How do many sparse reference-frame models coordinate, and how does spatial machinery generalize to abstract reasoning?",
         "caveat": "Publisher framing unverified. Thousand Brains is a theoretical account; validation claims in chapter labels are not independently established.",
-        "id": "6VQILbDqaI4"
+        "id": "6VQILbDqaI4",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -37144,7 +37427,9 @@
         ],
         "transcript_question": "Why do different SSL objectives avoid collapse, and what prior knowledge enters through augmentations and architecture?",
         "caveat": "Publisher framing unverified. Universality of visual categories is posed as a question, not an established result.",
-        "id": "EXJmodhu4_4"
+        "id": "EXJmodhu4_4",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -37540,7 +37825,10 @@
         ],
         "transcript_question": "What shared categorical structure connects sentence composition to quantum processes, and what must be supplied versus learned?",
         "caveat": "Publisher framing unverified. Quantum teleportation language and near-term advantage claims require careful interpretation.",
-        "id": "X9uSV1YcOy4"
+        "id": "X9uSV1YcOy4",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -37691,7 +37979,9 @@
         ],
         "transcript_question": "Which representation changes explain robust transfer and unadversarial recognition, and how do local certificates relate to distribution shift?",
         "caveat": "Publisher framing unverified. Robustness definitions and perturbation classes limit any generalization claim.",
-        "id": "_eHRICHlg1k"
+        "id": "_eHRICHlg1k",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -37842,7 +38132,9 @@
         ],
         "transcript_question": "How does the proposed measure separate prior knowledge and experience from generalization ability, and why is program synthesis needed?",
         "caveat": "Publisher framing unverified. Categorical neural limitations depend on architecture and computation assumptions.",
-        "id": "J0p_thJJnoo"
+        "id": "J0p_thJJnoo",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -37962,7 +38254,9 @@
         ],
         "transcript_question": "How can learned representations produce formally valid reasoning, and which inductive biases support transfer beyond familiar proofs?",
         "caveat": "Publisher framing unverified. Mathematical ability as a universal intelligence test is a hypothesis.",
-        "id": "ehNGGYFO6ms"
+        "id": "ehNGGYFO6ms",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -38154,7 +38448,9 @@
         ],
         "transcript_question": "Which variables should a learner adapt through meta-gradients, and how do diversity and environment selection affect lifelong transfer?",
         "caveat": "Publisher framing unverified. Reward sufficiency is the guest's hypothesis, not a prerequisite for valuing the methods.",
-        "id": "hfaZwgk_iS0"
+        "id": "hfaZwgk_iS0",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -38337,7 +38633,10 @@
         ],
         "transcript_question": "When do feature dependence and surrogate mismatch invalidate explanations, and how can explanation quality be tested statistically?",
         "caveat": "Publisher framing unverified. Interpretability objectives may be user-dependent and distinct from causal identification.",
-        "id": "0LIACHcxpHU"
+        "id": "0LIACHcxpHU",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -38826,7 +39125,10 @@
         ],
         "transcript_question": "How do spike timing and plasticity encode hierarchical feature bindings and transformation invariance without supervision?",
         "caveat": "Publisher framing unverified. Biological plausibility and computational advantage require separate evidence.",
-        "id": "aisgNLypUKs"
+        "id": "aisgNLypUKs",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -38905,7 +39207,9 @@
         ],
         "transcript_question": "Why do predictive nonrobust features persist, and which failures stem from data, objectives, or optimization?",
         "caveat": "Publisher framing unverified. A security focus shares time with foundations; defenses must be interpreted against their threat models.",
-        "id": "2PenK06tvE4"
+        "id": "2PenK06tvE4",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -39128,7 +39432,9 @@
         ],
         "transcript_question": "How does MDL probing distinguish accessible information from probe capacity, and how do objectives reshape token representations?",
         "caveat": "Publisher framing unverified. MDL and Kolmogorov complexity are related but not interchangeable computable quantities; publisher also corrects CPPN terminology.",
-        "id": "Q0kN_ZHHDQY"
+        "id": "Q0kN_ZHHDQY",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -39257,7 +39563,10 @@
         ],
         "transcript_question": "How should novelty and behavioral diversity be measured so that useful stepping stones survive without a known final objective?",
         "caveat": "Publisher framing unverified. Generalization from algorithmic search to all ambitious human goals is speculative.",
-        "id": "lhYGXYeMq_E"
+        "id": "lhYGXYeMq_E",
+        "full_reading": "core",
+        "in_library": false,
+        "library_note": "Rated core, but Stanley’s own founding paper, conference tutorial and Brain Inspired interview on the same topic are in the Library."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -39296,7 +39605,10 @@
         ],
         "transcript_question": "How do prior choices and approximate integration change uncertainty and decisions in small-data learning?",
         "caveat": "Publisher framing unverified. Introductory breadth may limit mathematical depth; chapter ordering contains a timestamp anomaly.",
-        "id": "RQ31MHw84o0"
+        "id": "RQ31MHw84o0",
+        "full_reading": "selected_passages",
+        "in_library": false,
+        "library_note": "The full reading found only selected passages worth studying; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -39353,7 +39665,9 @@
         ],
         "transcript_question": "How do geometric and probabilistic-numerical priors alter the learned function class, and when do these constraints hurt?",
         "caveat": "Publisher framing unverified. Physics analogies and specific architectures should be evaluated separately.",
-        "id": "mmDw5glry9w"
+        "id": "mmDw5glry9w",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -39591,7 +39905,10 @@
         ],
         "transcript_question": "Under what assumptions does persistence become variational inference, and how does this differ from reward maximization?",
         "caveat": "Publisher framing unverified. FEP and active inference should not be conflated; the description itself notes no account of the origin of FEP systems.",
-        "id": "KkR24ieh5Ow"
+        "id": "KkR24ieh5Ow",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -39639,7 +39956,9 @@
         ],
         "transcript_question": "Which representation properties change with width, depth, and loss, and which differences predict transfer performance?",
         "caveat": "Publisher framing unverified. Similarity metrics and augmentation choices may constrain claims of universal representations.",
-        "id": "1EqJyMy0LnE"
+        "id": "1EqJyMy0LnE",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -39842,7 +40161,9 @@
         ],
         "transcript_question": "How do information-theoretic lower bounds determine sampling and stopping strategies, especially outside the asymptotic regime?",
         "caveat": "Publisher framing unverified. Title emphasizes recommendations, but chapter scope is substantially broader learning theory.",
-        "id": "h-dYzjF8eFA"
+        "id": "h-dYzjF8eFA",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -39898,7 +40219,10 @@
         ],
         "transcript_question": "How does a typed ontology recover unstated information and resolve ambiguity, and can its structure be learned?",
         "caveat": "Publisher framing unverified. Categorical claims that language is unlearnable require precise scope; they do not determine the screening decision.",
-        "id": "b9qwLkJW2ig"
+        "id": "b9qwLkJW2ig",
+        "full_reading": "selected_passages",
+        "in_library": false,
+        "library_note": "The full reading found only selected passages worth studying; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -40022,7 +40346,10 @@
         ],
         "transcript_question": "Why does pruning preferentially remove rare information, and how do structured sparsity or local updates change that behavior?",
         "caveat": "Publisher framing unverified. Hardware-lock-in arguments are broader than the empirical compression claims.",
-        "id": "sQFxbQ7ade0"
+        "id": "sQFxbQ7ade0",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -40133,7 +40460,9 @@
         ],
         "transcript_question": "How do balanced cluster assignments and swapped prediction avoid collapse while learning transferable visual structure?",
         "caveat": "Publisher framing unverified. Chapter label says Optional transport; claimed transfer superiority is limited to the tested tasks.",
-        "id": "uqJ2hbDGHjY"
+        "id": "uqJ2hbDGHjY",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -40200,7 +40529,10 @@
         ],
         "transcript_question": "How can generalization difficulty and prior information be quantified without hiding intelligence in the developer or task specification?",
         "caveat": "Publisher framing unverified. ARC operationalizes a proposed human-like scope of intelligence, not all possible intelligence.",
-        "id": "mEVnu-KZjq4"
+        "id": "mEVnu-KZjq4",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -40311,7 +40643,9 @@
         ],
         "transcript_question": "How does a denoising regularizer constrain trajectories to credible regions without preventing useful exploration?",
         "caveat": "Publisher framing unverified. Industrial case studies demonstrate a setting; broad System 2 analogies remain hypotheses.",
-        "id": "HnZDmxYnpg4"
+        "id": "HnZDmxYnpg4",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -40441,7 +40775,9 @@
         ],
         "transcript_question": "Which early training changes make sparse subnetworks trainable, and how does mode connectivity explain rewinding's effects?",
         "caveat": "Publisher framing unverified. Lottery-ticket findings depend on pruning, initialization, and training regimes.",
-        "id": "SfjJoevBbjU"
+        "id": "SfjJoevBbjU",
+        "full_reading": "core",
+        "in_library": true
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -40570,7 +40906,10 @@
         ],
         "transcript_question": "Which factors causally improve transfer when compute and data are controlled, and what does a uniform task format contribute?",
         "caveat": "Publisher framing unverified. Empirical findings are model- and task-dependent; broad cognition digressions may be less developed.",
-        "id": "N-7rdJK4xlE"
+        "id": "N-7rdJK4xlE",
+        "full_reading": "selected_passages",
+        "in_library": false,
+        "library_note": "The full reading found only selected passages worth studying; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -40717,7 +41056,10 @@
         ],
         "transcript_question": "Why do contrastive representations improve policy sample efficiency, and which augmentations preserve decision-relevant state?",
         "caveat": "Publisher framing unverified. Near state-based performance is a reported benchmark result, not a universal guarantee.",
-        "id": "1MprzvYNpY8"
+        "id": "1MprzvYNpY8",
+        "full_reading": "worthwhile",
+        "in_library": false,
+        "library_note": "The full reading rated it worthwhile; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [
@@ -40783,7 +41125,10 @@
         ],
         "transcript_question": "How do environment mutation, transfer, and selection sustain useful novelty without collapsing to easy or unsolvable tasks?",
         "caveat": "Publisher framing unverified. Unbounded invention is an aspiration whose empirical limits need examination.",
-        "id": "sIv-JoFf-Ww"
+        "id": "sIv-JoFf-Ww",
+        "full_reading": "selected_passages",
+        "in_library": false,
+        "library_note": "The full reading found only selected passages worth studying; the Library keeps only episodes rated core."
       },
       "notes_scope": "Publisher material only; no additional transcript read in this pass.",
       "resources": [

@@ -12,7 +12,7 @@ This collection is part of that work. I use podcasts, lectures, courses and pape
 
 The [core](core/README.md) lists the ideas to master before branching out: 32 lenses and 35 phenomena, each with its root text, a teaching source where needed, and for phenomena a current-status source. 26 of them form the first tier.
 
-Everything else sits in one [Library](https://imaddabbura.github.io/intelligence-from-first-principles/): 570 items from 23 sources in a single list, all in the same form. Each entry says why the item is here and what a closer look should settle, and is tied to the core ideas it serves. Pick a core idea to see its root text, where to start, and every item that teaches it or goes deeper, best sources first. Search and the source filter work across the whole list.
+Everything else sits in one [Library](https://imaddabbura.github.io/intelligence-from-first-principles/): 490 items from 23 sources in a single list, all in the same form. Each entry says why the item is here and what a closer look should settle, and is tied to the core ideas it serves. Pick a core idea to see its root text, where to start, and every item that teaches it or goes deeper, best sources first. Search and the source filter work across the whole list.
 
 To use it offline, clone or download this repository and open **`index.html`** in a browser; it needs no installation, and video thumbnails load from YouTube only when you are online.
 
@@ -24,7 +24,7 @@ I examine the publisher’s summary, notes, chapter headings and references to d
 
 I set the research objective and selection criteria and used AI agents to screen sources, map the fields’ foundations and tie items to core ideas. This is not a claim that I have watched every item or checked every claim. Entries are judged from publisher descriptions unless they say otherwise.
 
-Downloaded transcripts, audio and complete publisher descriptions stay in my private research archive. [Attribution and source coverage](ATTRIBUTION.md) explains what is included. Earlier versions of this repository carried AI-assisted transcript reviews of 131 Machine Learning Street Talk episodes and a study path built on them. I removed them on 22 November 2026 in favour of one Library in one form; the git history keeps them.
+Downloaded transcripts, audio and complete publisher descriptions stay in my private research archive. [Attribution and source coverage](ATTRIBUTION.md) explains what is included. Earlier versions of this repository carried AI-assisted transcript reviews of 131 Machine Learning Street Talk episodes and a study path built on them. I removed them on 22 November 2026 in favour of one Library in one form; the git history keeps them. On 11 December 2026 I used those readings to narrow the podcast's share of the Library to the 47 episodes rated core, leaving out repeats of a topic that another episode or the guest's own lecture or paper covers more deeply; [the Machine Learning Street Talk page](collections/mlst/README.md) lists each episode left out and why.
 
 ## Sources
 

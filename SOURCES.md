@@ -2,13 +2,13 @@
 
 Each source has its own inventory boundaries. These dates describe the material included here; adding a source does not refresh the others.
 
-23 sources, 712 entries screened, 570 items in the [Library](https://imaddabbura.github.io/intelligence-from-first-principles/).
+23 sources, 712 entries screened, 490 items in the [Library](https://imaddabbura.github.io/intelligence-from-first-principles/).
 
 ## [Machine Learning Street Talk](https://www.youtube.com/@MachineLearningStreetTalk/videos) · Podcast
 
-**Snapshot:** 26 October 2026 · **Screened:** 269 entries · 9 April 2020 – 26 October 2026 · **In the Library:** 127 · [Source folder](collections/mlst/)
+**Snapshot:** 26 October 2026 · **Screened:** 269 entries · 9 April 2020 – 26 October 2026 · **In the Library:** 47 · [Source folder](collections/mlst/)
 
-Videos-tab snapshot; Shorts excluded. Two livestreams and 37 unmatched feed entries were screened separately and are not counted as additional unique uploads. 127 of the 269 uploads are in the Library.
+Videos-tab snapshot; Shorts excluded. Two livestreams and 37 unmatched feed entries were screened separately and are not counted as additional unique uploads. The 127 high-priority uploads were read in full; the 47 rated core, less repeats of topics covered more deeply elsewhere in the Library, are in it (11 December 2026).
 
 ## [Originator lectures and seminars](https://github.com/ImadDabbura/intelligence-from-first-principles) · Lecture
 

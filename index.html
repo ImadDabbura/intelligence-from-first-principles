@@ -25,7 +25,7 @@ const formIcon=(f,label)=>{const [name,path]=FORM[f]||['Item',''];return `<span 
 const formName=f=>(FORM[f]||['Item'])[0];
 const dur=s=>`${Math.floor(s/3600)}h ${Math.round(s%3600/60)}m`;
 // One library: every item has the same shape, whatever its source.
-const items=(data.backlog||[]).map(b=>({...b,id:b.key.split(':').slice(1).join(':'),core:b.core||[],pillars:b.pillars||[],hay:[b.title,formName(b.form),b.speaker,b.school,b.question,b.reason,b.source,(b.pillars||[]).join(' ')].join(' ').toLowerCase()}));
+const items=(data.backlog||[]).map(b=>({...b,id:b.key.split(':').slice(1).join(':'),core:b.core||[],pillars:b.pillars||[],sortTitle:b.title.replace(/^\s*(#\d+|0\d+)\s*[-–—:]*\s*/,'').replace(/^["'“‘\s]+/,''),hay:[b.title,formName(b.form),b.speaker,b.school,b.question,b.reason,b.source,(b.pillars||[]).join(' ')].join(' ').toLowerCase()}));
 const byId=Object.fromEntries(items.map(i=>[i.key,i]));
 const el=id=>document.getElementById(id),val=id=>el(id).value||'all';
 const relOf=(i,idea)=>i.core.find(c=>c.id===idea)?.relation;
@@ -38,9 +38,11 @@ function pick(id){if(!byId[id])return;selected=id;if(!matches(byId[id])){for(con
 function pickIdea(id){el('idea').value=coreById[id]?id:'all';history.replaceState(null,'',coreById[id]?'#idea='+id:'#');drawIdea();drawList();drawDetail();}
 function drawIdea(){const c=coreById[val('idea')];if(!c){el('ideabox').innerHTML='';return;}const link=o=>o&&o.url?` <a href="${esc(o.url)}" target="_blank" rel="noreferrer">${o.access&&!String(o.access).startsWith('free')?'DOI':'Open'}</a>`:'';
 el('ideabox').innerHTML=`<section class="idea"><span class="eyebrow">${c.kind==='lens'?'Lens':'Phenomenon'}${c.tier===1?' · first tier':''}</span><h2>${esc(c.id)} · ${esc(c.name)}</h2>${c.statement&&c.statement!==c.name?`<p>${esc(c.statement)}</p>`:''}<p><b>Root text:</b> ${esc(c.root.cite)}${link(c.root)}</p>${c.teaching?`<p><b>Start with:</b> ${esc(c.teaching.by||'')}, ${esc(c.teaching.title||'')} (${esc(c.teaching.length||'')})${link(c.teaching)}</p>`:''}${c.status_source?`<p><b>Current status:</b> ${esc(c.status_source.cite||c.status_source.title||'')}${link(c.status_source)}</p>`:''}${c.order?`<p class="small"><b>Order:</b> ${esc(c.order)}</p>`:''}${c.requires?.length?`<div class="chips"><span class="small">Requires</span>${c.requires.map(r=>`<button class="jump" data-idea="${esc(r)}">${esc(r)} · ${esc(coreById[r]?.name||r)}</button>`).join('')}</div>`:''}</section>`;}
+// Episode numbers (#032) and leading quotes do not decide the order.
+const byTitle=(x,y)=>x.sortTitle.localeCompare(y.sortTitle,undefined,{sensitivity:'base'});
 function drawList(){const o=val('order'),idea=val('idea');let a=items.filter(matches);
-const best=(x,y)=>(coreById[idea]?(REL[relOf(x,idea)]??9)-(REL[relOf(y,idea)]??9):0)||x.title.localeCompare(y.title);
-a.sort((x,y)=>o==='newest'?String(y.published_at||'').localeCompare(String(x.published_at||'')):o==='title'?x.title.localeCompare(y.title):best(x,y));
+const best=(x,y)=>(coreById[idea]?(REL[relOf(x,idea)]??9)-(REL[relOf(y,idea)]??9):0)||byTitle(x,y);
+a.sort((x,y)=>o==='newest'?String(y.published_at||'').localeCompare(String(x.published_at||'')):o==='title'?byTitle(x,y):best(x,y));
 if(!a.some(i=>i.key===selected)){selected=a[0]?.key||null;drawDetail();}
 el('resultcount').textContent=`${a.length} of ${items.length} items shown`;
 el('list').innerHTML=a.map(i=>`<button class="entry ${i.key===selected?'selected':''}" data-id="${esc(i.key)}">${formIcon(i.form)}<span><b>${esc(i.title)}</b><span class="small">${esc([formName(i.form),i.speaker,i.source].filter(Boolean).join(' · '))}</span><br><span class="small">${esc([String(i.published_at||'').slice(0,10),i.duration_seconds?dur(i.duration_seconds):''].filter(Boolean).join(' · '))}</span>${coreById[idea]&&relOf(i,idea)?`<br><span class="badge${REL[relOf(i,idea)]<3?' core':''}">${esc(relLabel[relOf(i,idea)])}</span>`:''}</span></button>`).join('')||'<p class="muted">No matching items. Change the search or filters.</p>';}

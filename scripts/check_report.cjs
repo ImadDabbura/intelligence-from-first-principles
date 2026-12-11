@@ -101,6 +101,12 @@ nodes.search.value = 'sentinel-no-such-item'; run('drawList()');
 assert(nodes.list.innerHTML.includes('No matching items'));
 assert.equal(nodes.detail.innerHTML, '');
 nodes.search.value = ''; nodes.order.value = 'newest'; run('drawList()'); assert.equal(count(), total);
+// Title order ignores episode numbers and leading quotes, so numbered episodes do not crowd the top.
+nodes.order.value = 'title'; run('drawList()');
+const firstTitles = [...nodes.list.innerHTML.matchAll(/<b>([^<]*)<\/b>/g)].slice(0, 20).map(m => m[1]);
+assert(firstTitles.every(t => !/^\s*(#\d|&quot;)/.test(t)), 'no numbered or quoted title jumps the queue');
+assert.equal(run(`items.find(i => i.title.startsWith('#033 ')).sortTitle.slice(0, 12)`), 'Karl Friston');
+nodes.order.value = 'relevance'; run('drawList()');
 assert.equal(run("esc('<script>bad()</script>')"), '&lt;script&gt;bad()&lt;/script&gt;');
 // The sources and their coverage live in SOURCES.md, linked from the page.
 assert(!html.includes('id="coverage"') && !html.includes('id="status-line"'), 'no source list on the page');

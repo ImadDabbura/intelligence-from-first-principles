@@ -2,7 +2,7 @@
 
 Each source has its own inventory boundaries. These dates describe the material included here; adding a source does not refresh the others.
 
-24 sources, 742 entries screened, 520 items in the [Library](https://imaddabbura.github.io/intelligence-from-first-principles/).
+24 sources, 824 entries screened, 520 items in the [Library](https://imaddabbura.github.io/intelligence-from-first-principles/).
 
 ## [Machine Learning Street Talk](https://www.youtube.com/@MachineLearningStreetTalk/videos) · Podcast
 
@@ -144,6 +144,6 @@ Kavli Institute for Theoretical Physics programme talks on learning, neural comp
 
 ## [Question-first search](https://github.com/ImadDabbura/intelligence-from-first-principles) · Mixed
 
-**Snapshot:** 12 December 2026 · **Screened:** 30 entries · 11 September 1987 – 12 April 2026 · **In the Library:** 30 · [Source folder](collections/question-first/)
+**Snapshot:** 12 December 2026 · **Screened:** 112 entries · 4 July 1946 – 12 April 2026 · **In the Library:** 30 · [Source folder](collections/question-first/)
 
 Search from the seven guiding questions for people the Library did not have: 812 found, 198 checked against their own texts, 449 expositions screened, 106 papers read in full. Kept only the 16 papers that two independent readings both rated core, and 14 lectures by their authors on the same ideas (verified on the source page, not watched). The other 614 people were not examined.

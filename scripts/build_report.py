@@ -77,7 +77,7 @@ def sources_page(collections, backlog):
 def build_shared(root=ROOT):
     registry = load(root / 'collections.json')
     assert registry and len({c['id'] for c in registry}) == len(registry), 'Missing or duplicate sources'
-    episodes, collections, screened, backlog = [], [], [], []
+    episodes, collections, screened, backlog, left_out = [], [], [], [], []
     for collection in registry:
         cid = collection['id']
         assert re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', cid), cid
@@ -124,13 +124,21 @@ def build_shared(root=ROOT):
             sc = item.get('screening') or {}
             if sc.get('priority') != 'high':
                 continue
-            if sc.get('in_library') is False:
-                assert sc.get('library_note'), f"{cid}:{item['id']}: left out without a reason"
-                continue
             web(item['url'])
             fmt = sc.get('format') or collection['format']
             form = sc.get('form') or FORM_OF_FORMAT.get(fmt.lower())
             assert form in FORMS, f"{cid}:{item['id']}: unknown form for format {fmt!r}"
+            if sc.get('in_library') is False:
+                assert sc.get('library_note'), f"{cid}:{item['id']}: left out without a reason"
+                # Read in full and left out: not a Library item, but the page says that it exists and why it is not here.
+                left_out.append({
+                    'key': f"{cid}:{item['id']}", 'title': item.get('title') or '', 'url': item['url'],
+                    'published_at': item.get('published_at'), 'duration_seconds': item.get('duration_seconds'),
+                    'source': collection['name'], 'source_id': cid, 'form': form,
+                    'speaker': sc.get('speaker') or sc.get('person') or '', 'rating': sc.get('full_reading') or '',
+                    'note': sc['library_note'], 'about': sc.get('publisher_promise') or '',
+                    'core': list(sc.get('core_ideas') or [])})
+                continue
             backlog.append({
                 'key': f"{cid}:{item['id']}", 'title': item.get('title') or '', 'url': item['url'],
                 'published_at': item.get('published_at'), 'duration_seconds': item.get('duration_seconds'),
@@ -156,6 +164,9 @@ def build_shared(root=ROOT):
                 assert m['relation'] in RELATIONS, f'{key}: unknown relation {m["relation"]}'
     for item in backlog:
         item['core'] = links.get(item['key'], [])
+    for item in left_out:
+        assert not core or set(item['core']) <= core_ids, f"{item['key']}: unknown core id in core_ideas"
+    assert not {i['key'] for i in left_out} & {b['key'] for b in backlog}, 'An item is both in the Library and left out'
     assert set(links) <= {b['key'] for b in backlog}, 'core/links.json names items that are not in the Library'
     payload = {
         'schema_version': 1,
@@ -163,12 +174,12 @@ def build_shared(root=ROOT):
         'summary': {'screened': len(screened), 'reviewed': len(episodes),
                     'decisions': dict(Counter(e['decision'] for e in episodes)),
                     'inventory_range': publication_range(screened), 'reviewed_range': publication_range(episodes)},
-        'episodes': episodes, 'backlog': backlog, 'core': core,
+        'episodes': episodes, 'backlog': backlog, 'left_out': left_out, 'core': core,
     }
     template = (root / 'scripts/report-template.html').read_text(encoding='utf-8')
     assert template.count('__PAYLOAD__') == 1
-    # The page shows the Library only.
-    page = {k: payload[k] for k in ['schema_version', 'collections', 'summary', 'backlog', 'core']}
+    # The page shows the Library, and beside it what was read in full and left out.
+    page = {k: payload[k] for k in ['schema_version', 'collections', 'summary', 'backlog', 'left_out', 'core']}
     outputs = {
         root / 'report.json': dump(payload),
         root / 'SOURCES.md': sources_page(collections, backlog),

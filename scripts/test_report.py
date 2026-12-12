@@ -65,6 +65,18 @@ class MultipleSources(unittest.TestCase):
         data = build_shared(self.root)[1]
         self.assertEqual(len(data['backlog']), len(before['backlog']) - 1)
         self.assertNotIn('test-lectures:' + self.id, {b['key'] for b in data['backlog']})
+        # It is listed beside the Library with its reason and the core ideas recorded for it, and the page receives it.
+        self.item['screening']['core_ideas'] = ['L1']
+        (self.root / 'collections/test-lectures/screening.json').write_text(dump({'episodes': [self.item]}))
+        outputs, data = build_shared(self.root)
+        gone = next(i for i in data['left_out'] if i['key'] == 'test-lectures:' + self.id)
+        self.assertEqual((gone['note'], gone['core']), ('Synthetic: left out after a full reading.', ['L1']))
+        self.assertIn('"left_out"', next(text for p, text in outputs.items() if p.suffix == '.html'))
+        self.item['screening']['core_ideas'] = ['L999']
+        (self.root / 'collections/test-lectures/screening.json').write_text(dump({'episodes': [self.item]}))
+        with self.assertRaisesRegex(AssertionError, 'unknown core id in core_ideas'):
+            build_shared(self.root)
+        self.item['screening']['core_ideas'] = []
         del self.item['screening']['library_note']
         (self.root / 'collections/test-lectures/screening.json').write_text(dump({'episodes': [self.item]}))
         with self.assertRaisesRegex(AssertionError, 'left out without a reason'):

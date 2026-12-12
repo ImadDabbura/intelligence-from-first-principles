@@ -96,6 +96,32 @@ const other = items.find(i => i.source_id !== 'mlst'), mlst = items.find(i => i.
 nodes.source.value = other.source_id; run('drawList()'); run(`pick(${JSON.stringify(mlst.key)})`);
 assert.equal(nodes.source.value, 'all'); assert.equal(run('selected'), mlst.key);
 
+// Read in full and left out: listed under the results with a reason, never counted as Library items.
+const left = payload.left_out;
+assert(left.length && left.every(l => l.note && l.url && Array.isArray(l.core)), 'every left-out item has a link and a reason');
+assert(!left.some(l => items.some(i => i.key === l.key)), 'a left-out item is not a Library item');
+const loCount = () => (nodes.list.innerHTML.match(/<a class="lo"/g) || []).length;
+nodes.source.value = 'all'; nodes.search.value = ''; run("pickIdea('all')");
+assert.equal(count(), total, 'left-out items do not change the Library count');
+assert.equal(loCount(), left.length);
+assert(nodes.list.innerHTML.includes(`<summary>Read in full and left out (${left.length})</summary>`), 'the group is collapsed under the results');
+assert(nodes.resultcount.textContent.includes(`${left.length} more read in full and left out`));
+// A search finds them by title or by the reason they were left out.
+const probe = left.find(l => l.core.length);
+nodes.search.value = probe.title.toLowerCase(); run('drawList()');
+assert(loCount() >= 1 && nodes.list.innerHTML.includes(run(`esc(${JSON.stringify(probe.title)})`)), 'search finds a left-out item by title');
+assert(nodes.list.innerHTML.includes(run(`esc(${JSON.stringify(probe.note)})`)), 'its reason is shown');
+nodes.search.value = '';
+// A core idea lists the left-out items recorded for it; a source lists its own.
+run(`pickIdea(${JSON.stringify(probe.core[0])})`);
+assert.equal(loCount(), left.filter(l => l.core.includes(probe.core[0])).length, 'left-out items follow the core idea');
+run("pickIdea('all')"); nodes.source.value = probe.source_id; run('drawList()');
+assert.equal(loCount(), left.filter(l => l.source_id === probe.source_id).length, 'left-out items follow the source filter');
+nodes.source.value = 'all';
+nodes.search.value = 'sentinel-no-such-item'; run('drawList()');
+assert(loCount() === 0 && !nodes.list.innerHTML.includes('class="leftout"'), 'no group when nothing was left out for the search');
+nodes.search.value = ''; run('drawList()');
+
 // Search and sort work across the whole library.
 nodes.search.value = 'sentinel-no-such-item'; run('drawList()');
 assert(nodes.list.innerHTML.includes('No matching items'));
@@ -130,4 +156,4 @@ assert(second.nodes.list.innerHTML.includes('Test lecture series'));
 assert.equal(second.run('selected'), extra.key);
 assert.equal(setup(multi, '#' + encodeURIComponent(extra.key)).run('selected'), extra.key);
 assert.equal(setup(multi, '#' + mlst.key.split(':')[1]).run('initial'), null, 'an ambiguous bare id preselects nothing');
-console.log(`Passed: one Library of ${total} items from ${sources.size} sources in one form, source filter, ${payload.core.length} core ideas with sources and ordering, deep links, cross-source ID collisions and text escaping.`);
+console.log(`Passed: one Library of ${total} items from ${sources.size} sources in one form, source filter, ${payload.core.length} core ideas with sources and ordering, ${left.length} items read in full and left out listed beside it, deep links, cross-source ID collisions and text escaping.`);

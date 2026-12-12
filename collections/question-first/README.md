@@ -11,7 +11,7 @@ The rest of the Library was built by following venues and people it already knew
 - Found: 812 people not already in the Library; 198 of them, each found by more than one search, were taken forward.
 - Screened: 449 expositions by those 198 people. Read in full: 106 papers.
 - Kept: 16 papers that two independent readings both rated core, and 14 lectures by their authors on the same ideas.
-- Known gaps: the other 614 people were not examined. Fifteen papers that passed the screen could not be opened and were not read. Papers rated worthwhile or lower are not listed. Lectures in other languages, lectures by other speakers and summer-school sessions were left out.
+- Known gaps: the other 614 people were not examined. Fifteen papers that passed the screen could not be opened and were not read. Papers read in full and rated worthwhile or lower are not in the Library; 82 of them are recorded here and shown on the Library page as read in full and left out. Six more were read but are not recorded: two are already in the Library and four have no official or author-hosted copy to link. Lectures in other languages, lectures by other speakers and summer-school sessions were left out.
 
 ## First filter
 
@@ -66,3 +66,4 @@ I set the questions and the bar. AI agents did the searching, screening and read
 ## Revision record
 
 - 2026-12-12: source added with 16 papers and 14 lectures.
+- 2026-12-12: 82 papers read in full and not kept recorded, so the Library page can show that they exist.

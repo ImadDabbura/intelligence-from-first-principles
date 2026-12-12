@@ -12,7 +12,7 @@ This collection is part of that work. I use podcasts, lectures, courses and pape
 
 The [core](core/README.md) lists the ideas to master before branching out: 32 lenses and 35 phenomena, each with its root text, a teaching source where needed, and for phenomena a current-status source. 26 of them form the first tier.
 
-Everything else sits in one [Library](https://imaddabbura.github.io/intelligence-from-first-principles/): 520 items from 24 sources in a single list, all in the same form. Each entry says why the item is here and what a closer look should settle, and is tied to the core ideas it serves. Pick a core idea to see its root text, where to start, and every item that teaches it or goes deeper, best sources first. Search and the source filter work across the whole list.
+Everything else sits in one [Library](https://imaddabbura.github.io/intelligence-from-first-principles/): 520 items from 24 sources in a single list, all in the same form. Each entry says why the item is here and what a closer look should settle, and is tied to the core ideas it serves. Pick a core idea to see its root text, where to start, and every item that teaches it or goes deeper, best sources first. Search and the source filter work across the whole list. Under the results, a collapsed group lists what was read in full and left out, each with the reason, so a search or a core idea also shows what else exists on it.
 
 To use it offline, clone or download this repository and open **`index.html`** in a browser; it needs no installation, and video thumbnails load from YouTube only when you are online.
 

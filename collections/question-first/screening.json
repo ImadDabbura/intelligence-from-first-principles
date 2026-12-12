@@ -1,0 +1,919 @@
+{
+ "methodology": {
+  "bar": "Same as the rest of the Library for lectures. Papers were held to a stricter bar: read in full twice, and kept only when both readings rated the text core.",
+  "rubric": {
+   "A": "Originator or primary architect",
+   "B": "Unifying principle",
+   "C": "Derivation shown",
+   "D": "Contested or falsifiable",
+   "E": "Density",
+   "F": "Model update beyond the existing collection"
+  },
+  "decisions": "Same as MLST: read_transcript is not a watch recommendation.",
+  "access": "Question-first search, 11–12 December 2026. For each of the seven guiding questions, AI scouts mapped the fields that work on it under their own names and listed people who originated an idea bearing on it, without starting from people already in the Library (812 people). The 198 people found more than once were checked against their own texts; 449 of their expositions were screened on the A–F rubric; 106 papers were read in full; every paper a first reader rated core was read again, blind, by a second reader. The 16 papers both readers rated core are kept. Lectures were then searched for by person, not by paper; those on the same idea, in English, with details verified on the source page, are kept unwatched."
+ },
+ "episodes": [
+  {
+   "id": "de-finetti-1937-prevision",
+   "title": "La prévision : ses lois logiques, ses sources subjectives",
+   "url": "https://www.numdam.org/item/AIHP_1937__7_1_1_0.pdf",
+   "published_at": null,
+   "duration_seconds": null,
+   "screening": {
+    "id": "de-finetti-1937-prevision",
+    "index": 0,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Bayesian / probabilistic modeling",
+    "person": "Bruno de Finetti",
+    "speaker": "Bruno de Finetti",
+    "format": "writing",
+    "theme": [
+     "Bayesian / probabilistic modeling"
+    ],
+    "publisher_promise": "Derives the probability calculus from one condition, coherence (no combination of bets yields a sure win against you), then shows that judging trials exchangeable ('equivalent') forces the law to be a mixture of i.i.d. laws, makes frequencies converge, and drives the predictive probability of the next trial toward the observed frequency; this is offered as the full subjective account of induction for that case.",
+    "screening_reason": "Derives the probability calculus from one condition, coherence (no combination of bets yields a sure win against you), then shows that judging trials exchangeable ('equivalent') forces the law to be a mixture of i.i.d. laws, makes frequencies converge, and drives the predictive probability of the next trial toward the observed frequency; this is offered as the full subjective account of induction for that case. Two independent AI-assisted full readings in December 2026 both rated it core. Annales de l'Institut Henri Poincaré 7(1):1–68, 1937; in French. Rubric: A✓ B✓ C✓ · D 2 · E 2 · F 1.",
+    "evidence": [],
+    "transcript_question": "How exactly does the representation of equivalent events justify letting observed frequencies guide prediction, and where does de Finetti say the argument stops working?",
+    "caveat": "Read in French, all 68 journal pages; the functional-integration proofs of Chapter IV were not checked line by line. The rating rests on two AI-assisted readings of the text; no person has checked them.",
+    "full_reading": "core",
+    "readers": 2,
+    "in_library": true
+   },
+   "notes_scope": "Question-first search: read in full by two independent AI-assisted readers; both rated it core.",
+   "resources": []
+  },
+  {
+   "id": "plotkin-1971-inductive-inference",
+   "title": "Automatic Methods of Inductive Inference",
+   "url": "https://era.ed.ac.uk/bitstreams/ff08fdbc-d3c1-425d-881b-755c572d0342/download",
+   "published_at": null,
+   "duration_seconds": null,
+   "screening": {
+    "id": "plotkin-1971-inductive-inference",
+    "index": 1,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Symbolic / compositional",
+    "person": "Gordon Plotkin",
+    "speaker": "Gordon Plotkin",
+    "format": "writing",
+    "theme": [
+     "Symbolic / compositional"
+    ],
+    "publisher_promise": "Formalises hypothesis discovery as finding the nicest set of clauses that generalises the observed experiments relative to background knowledge and stays consistent with them.",
+    "screening_reason": "Formalises hypothesis discovery as finding the nicest set of clauses that generalises the observed experiments relative to background knowledge and stays consistent with them. It proves that least general generalisations (lggs) of clauses always exist and are computable, that best explanations lie in the lattice of lggs of subsets of the data, but that no algorithm finds a best explanation in general (reduction from first-order consistency); decidable special cases exist. Two independent AI-assisted full readings in December 2026 both rated it core. PhD thesis, University of Edinburgh, 1971. Rubric: A✓ B✓ C✓ · D 1 · E 1 · F 2.",
+    "evidence": [],
+    "transcript_question": "What exactly is the negative result for simplicity measures, which special cases are decidable, and what does the least general generalisation select among hypotheses that fit?",
+    "caveat": "A 230-page scanned thesis. One reading covered every page to the conclusions; the other skimmed some technical lemmas (pp. 65–69, 88–103) and part of the experiments. The rating rests on two AI-assisted readings of the text; no person has checked them.",
+    "full_reading": "core",
+    "readers": 2,
+    "in_library": true
+   },
+   "notes_scope": "Question-first search: read in full by two independent AI-assisted readers; both rated it core.",
+   "resources": []
+  },
+  {
+   "id": "shepard-1987-universal-law",
+   "title": "Toward a Universal Law of Generalization for Psychological Science",
+   "url": "https://doi.org/10.1126/science.3629243",
+   "published_at": "1987-09-11",
+   "duration_seconds": null,
+   "screening": {
+    "id": "shepard-1987-universal-law",
+    "index": 2,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Bayesian cognition",
+    "person": "Roger N. Shepard",
+    "speaker": "Roger N. Shepard",
+    "format": "writing",
+    "theme": [
+     "Bayesian cognition"
+    ],
+    "publisher_promise": "If stimuli are placed in a psychological space recovered by nonmetric multidimensional scaling, the probability that a response learned to one stimulus generalizes to another falls off approximately exponentially with distance, across species and modalities, under a Euclidean or city-block metric.",
+    "screening_reason": "If stimuli are placed in a psychological space recovered by nonmetric multidimensional scaling, the probability that a response learned to one stimulus generalizes to another falls off approximately exponentially with distance, across species and modalities, under a Euclidean or city-block metric. Two independent AI-assisted full readings in December 2026 both rated it core. Science 237:1317–1323, 1987. Rubric: A✓ B✓ C✓ · D 2 · E 2 · F 2.",
+    "evidence": [],
+    "transcript_question": "What assumptions about consequential regions does the derivation need, and when does the second metric apply?",
+    "caveat": "All 7 pages read. The publisher's copy may be paywalled. The rating rests on two AI-assisted readings of the text; no person has checked them.",
+    "full_reading": "core",
+    "readers": 2,
+    "in_library": true
+   },
+   "notes_scope": "Question-first search: read in full by two independent AI-assisted readers; both rated it core.",
+   "resources": []
+  },
+  {
+   "id": "seung-sompolinsky-tishby-1992",
+   "title": "Statistical mechanics of learning from examples",
+   "url": "https://doi.org/10.1103/PhysRevA.45.6056",
+   "published_at": "1992-04-01",
+   "duration_seconds": null,
+   "screening": {
+    "id": "seung-sompolinsky-tishby-1992",
+    "index": 3,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Statistical physics of learning",
+    "person": "H. Sebastian Seung",
+    "speaker": "H. Sebastian Seung, Haim Sompolinsky, Naftali Tishby",
+    "format": "writing",
+    "theme": [
+     "Statistical physics of learning"
+    ],
+    "publisher_promise": "Treating training as Langevin dynamics with noise temperature T, the weights settle into a Gibbs distribution.",
+    "screening_reason": "Treating training as Langevin dynamics with noise temperature T, the weights settle into a Gibbs distribution. Generalization error as a function of examples per weight (alpha = P/N) can then be computed for large networks with the high-temperature limit, the annealed approximation and the replica method. Two independent AI-assisted full readings in December 2026 both rated it core. Physical Review A 45:6056–6091, 1992. Rubric: A✓ B✓ C✓ · D 1 · E 2 · F 2.",
+    "evidence": [],
+    "transcript_question": "What determines which learning-curve class a network falls in, and how far does the classification survive outside the annealed approximation?",
+    "caveat": "All 36 pages read, including appendices A–F; the appendix derivations were not checked line by line. The publisher's copy may be paywalled. The rating rests on two AI-assisted readings of the text; no person has checked them.",
+    "full_reading": "core",
+    "readers": 2,
+    "in_library": true
+   },
+   "notes_scope": "Question-first search: read in full by two independent AI-assisted readers; both rated it core.",
+   "resources": []
+  },
+  {
+   "id": "kearns-valiant-1994-cryptographic",
+   "title": "Cryptographic Limitations on Learning Boolean Formulae and Finite Automata",
+   "url": "https://www.cis.upenn.edu/~mkearns/papers/cryptojacm.pdf",
+   "published_at": null,
+   "duration_seconds": null,
+   "screening": {
+    "id": "kearns-valiant-1994-cryptographic",
+    "index": 4,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Statistical learning theory",
+    "person": "Michael Kearns",
+    "speaker": "Michael Kearns, Leslie Valiant",
+    "format": "writing",
+    "theme": [
+     "Statistical learning theory"
+    ],
+    "publisher_promise": "Proves representation-independent hardness of learning in the PAC (distribution-free) model: polynomial-size Boolean formulae, acyclic DFAs and constant-depth threshold circuits are not even weakly learnable in polynomial time, by any polynomially evaluatable hypothesis class, unless RSA can be inverted, quadratic residues recognized, or Blum integers factored.",
+    "screening_reason": "Proves representation-independent hardness of learning in the PAC (distribution-free) model: polynomial-size Boolean formulae, acyclic DFAs and constant-depth threshold circuits are not even weakly learnable in polynomial time, by any polynomially evaluatable hypothesis class, unless RSA can be inverted, quadratic residues recognized, or Blum integers factored. Two independent AI-assisted full readings in December 2026 both rated it core. Journal of the ACM 41(1):67–95, 1994. Rubric: A✓ B✓ C✓ · D 1 · E 2 · F 2.",
+    "evidence": [],
+    "transcript_question": "What property of a concept class makes the cryptographic reduction work, and what does it say about data that is statistically learnable but computationally out of reach?",
+    "caveat": "All 29 pages read, from the first author's own copy of the journal paper. The rating rests on two AI-assisted readings of the text; no person has checked them.",
+    "full_reading": "core",
+    "readers": 2,
+    "in_library": true
+   },
+   "notes_scope": "Question-first search: read in full by two independent AI-assisted readers; both rated it core.",
+   "resources": []
+  },
+  {
+   "id": "balasubramanian-1996-occam",
+   "title": "A Geometric Formulation of Occam's Razor for Inference of Parametric Distributions",
+   "url": "https://arxiv.org/abs/adap-org/9601001",
+   "published_at": "1996-01-08",
+   "duration_seconds": null,
+   "screening": {
+    "id": "balasubramanian-1996-occam",
+    "index": 5,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Information geometry",
+    "person": "Vijay Balasubramanian",
+    "speaker": "Vijay Balasubramanian",
+    "format": "writing",
+    "theme": [
+     "Information geometry"
+    ],
+    "publisher_promise": "Defines the razor of a parametric family relative to a true distribution t, R_N(A) = integral of sqrt(det J) exp(-N D(t||theta)) over the Fisher volume, and shows that its log expands as N times the KL distance to the closest model, plus (d/2) ln N, plus O(1) geometric terms measuring how much of the manifold's distinguishable volume lies near the truth, plus curvature-dependent 1/N terms.",
+    "screening_reason": "Defines the razor of a parametric family relative to a true distribution t, R_N(A) = integral of sqrt(det J) exp(-N D(t||theta)) over the Fisher volume, and shows that its log expands as N times the KL distance to the closest model, plus (d/2) ln N, plus O(1) geometric terms measuring how much of the manifold's distinguishable volume lies near the truth, plus curvature-dependent 1/N terms. Two independent AI-assisted full readings in December 2026 both rated it core. arXiv adap-org/9601001, a preprint. Rubric: A✓ B✓ C✓ · D 1 · E 2 · F 2.",
+    "evidence": [],
+    "transcript_question": "Is 'equal weight to distinguishable distributions' a justified prior, and what does the geometric volume term add beyond parameter counting?",
+    "caveat": "All 35 pages of the arXiv preprint read. It is a preprint, not a refereed version. The rating rests on two AI-assisted readings of the text; no person has checked them.",
+    "full_reading": "core",
+    "readers": 2,
+    "in_library": true
+   },
+   "notes_scope": "Question-first search: read in full by two independent AI-assisted readers; both rated it core.",
+   "resources": []
+  },
+  {
+   "id": "baxter-2000-inductive-bias",
+   "title": "A Model of Inductive Bias Learning",
+   "url": "https://arxiv.org/abs/1106.0245",
+   "published_at": null,
+   "duration_seconds": null,
+   "screening": {
+    "id": "baxter-2000-inductive-bias",
+    "index": 6,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Statistical learning theory",
+    "person": "Jonathan Baxter",
+    "speaker": "Jonathan Baxter",
+    "format": "writing",
+    "theme": [
+     "Statistical learning theory"
+    ],
+    "publisher_promise": "Inductive bias, represented as the choice of hypothesis space H, can itself be learned when the learner samples many tasks from an environment (a distribution Q over tasks): a space that does well on enough training tasks provably does well on new tasks, with sample sizes governed by covering numbers of the family of spaces.",
+    "screening_reason": "Inductive bias, represented as the choice of hypothesis space H, can itself be learned when the learner samples many tasks from an environment (a distribution Q over tasks): a space that does well on enough training tasks provably does well on new tasks, with sample sizes governed by covering numbers of the family of spaces. Two independent AI-assisted full readings in December 2026 both rated it core. Journal of Artificial Intelligence Research 12:149–198, 2000; posted to arXiv in 2011. Rubric: A✓ B✓ C✓ · D 1 · E 2 · F 2.",
+    "evidence": [],
+    "transcript_question": "What does the environment-of-tasks assumption require, and when does the per-task cost fall to O(a + b/n)?",
+    "caveat": "All 50 pages read, including the appendices; the measurability appendix only briefly. The rating rests on two AI-assisted readings of the text; no person has checked them.",
+    "full_reading": "core",
+    "readers": 2,
+    "in_library": true
+   },
+   "notes_scope": "Question-first search: read in full by two independent AI-assisted readers; both rated it core.",
+   "resources": []
+  },
+  {
+   "id": "vereshchagin-vitanyi-2004-structure-functions",
+   "title": "Kolmogorov's Structure Functions and Model Selection",
+   "url": "https://arxiv.org/abs/cs/0204037",
+   "published_at": "2002-04-16",
+   "duration_seconds": null,
+   "screening": {
+    "id": "vereshchagin-vitanyi-2004-structure-functions",
+    "index": 7,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Algorithmic information / universal induction",
+    "person": "Nikolai Vereshchagin",
+    "speaker": "Nikolai Vereshchagin, Paul Vitányi",
+    "format": "writing",
+    "theme": [
+     "Algorithmic information / universal induction"
+    ],
+    "publisher_promise": "For individual finite data and finite-set models of bounded Kolmogorov complexity, it proves that the constrained two-part MDL code length and constrained maximum likelihood determine the best-fitting model (minimal randomness deficiency) at every complexity level, with certainty and whether or not a 'true' model is in the class: beta_x(alpha) = lambda_x(alpha) - K(x) up to O(log n).",
+    "screening_reason": "For individual finite data and finite-set models of bounded Kolmogorov complexity, it proves that the constrained two-part MDL code length and constrained maximum likelihood determine the best-fitting model (minimal randomness deficiency) at every complexity level, with certainty and whether or not a 'true' model is in the class: beta_x(alpha) = lambda_x(alpha) - K(x) up to O(log n). Two independent AI-assisted full readings in December 2026 both rated it core. IEEE Transactions on Information Theory 50(12), 2004; the date is the first arXiv posting. Rubric: A✓ B✓ C✓ · D 1 · E 2 · F 2.",
+    "evidence": [],
+    "transcript_question": "What do the results imply for practical MDL and maximum likelihood, given that the functions are uncomputable and hold only up to logarithmic terms?",
+    "caveat": "All 25 pages of arXiv version 5 read; the appendix proofs were followed at the level of statements. It assumes background in Kolmogorov complexity. The rating rests on two AI-assisted readings of the text; no person has checked them.",
+    "full_reading": "core",
+    "readers": 2,
+    "in_library": true
+   },
+   "notes_scope": "Question-first search: read in full by two independent AI-assisted readers; both rated it core.",
+   "resources": []
+  },
+  {
+   "id": "janzing-schoelkopf-2008-algorithmic-markov",
+   "title": "Causal inference using the algorithmic Markov condition",
+   "url": "https://arxiv.org/abs/0804.3678",
+   "published_at": "2008-04-23",
+   "duration_seconds": null,
+   "screening": {
+    "id": "janzing-schoelkopf-2008-algorithmic-markov",
+    "index": 8,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Causality",
+    "person": "Dominik Janzing",
+    "speaker": "Dominik Janzing, Bernhard Schölkopf",
+    "format": "writing",
+    "theme": [
+     "Causality"
+    ],
+    "publisher_promise": "Replacing statistical conditional independence with vanishing conditional algorithmic mutual information gives a causal Markov condition for single objects (strings), with recursive, local and global forms proved equivalent and derived from a model in which each object is computed by an independent program from its parents.",
+    "screening_reason": "Replacing statistical conditional independence with vanishing conditional algorithmic mutual information gives a causal Markov condition for single objects (strings), with recursive, local and global forms proved equivalent and derived from a model in which each object is computed by an independent program from its parents. Two independent AI-assisted full readings in December 2026 both rated it core. IEEE Transactions on Information Theory 56, 2010; the arXiv preprint of 2008 was read. Rubric: A✓ B✓ C✓ · D 2 · E 2 · F 2.",
+    "evidence": [],
+    "transcript_question": "How strong is the justification that true causal kernels must be algorithmically independent, and what do the decidable variants actually lose relative to the uncomputable condition?",
+    "caveat": "All 46 pages of the 2008 arXiv preprint read; the version published in 2010 may differ. The rating rests on two AI-assisted readings of the text; no person has checked them.",
+    "full_reading": "core",
+    "readers": 2,
+    "in_library": true
+   },
+   "notes_scope": "Question-first search: read in full by two independent AI-assisted readers; both rated it core.",
+   "resources": []
+  },
+  {
+   "id": "kelly-2010-simplicity-truth-probability",
+   "title": "Simplicity, Truth, and Probability",
+   "url": "http://www.andrew.cmu.edu/user/kk3n/homepage/prasanta10.pdf",
+   "published_at": "2010-09-23",
+   "duration_seconds": null,
+   "screening": {
+    "id": "kelly-2010-simplicity-truth-probability",
+    "index": 9,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Algorithmic information / universal induction",
+    "person": "Kevin T. Kelly",
+    "speaker": "Kevin T. Kelly",
+    "format": "writing",
+    "theme": [
+     "Algorithmic information / universal induction"
+    ],
+    "publisher_promise": "Standard justifications of Ockham's razor fail: Bayes-factor arguments smuggle in a prior bias toward simple possibilities, over-fitting arguments (AIC and kin) justify predictive accuracy rather than true theories and break for interventions, and convergence in the limit does not single out simplicity.",
+    "screening_reason": "Standard justifications of Ockham's razor fail: Bayes-factor arguments smuggle in a prior bias toward simple possibilities, over-fitting arguments (AIC and kin) justify predictive accuracy rather than true theories and break for interventions, and convergence in the limit does not single out simplicity. Two independent AI-assisted full readings in December 2026 both rated it core. Chapter for the Handbook of the Philosophy of Statistics; the author's draft dated 23 September 2010 was read. Rubric: A✓ B✓ C✓ · D 2 · E 2 · F 2.",
+    "evidence": [],
+    "transcript_question": "How is simplicity defined in the efficiency theorem, is it language-independent, and is Ockham shown necessary or uniquely optimal?",
+    "caveat": "All 48 pages of the author's draft read. Part survey of earlier justifications, part his own theorem. The rating rests on two AI-assisted readings of the text; no person has checked them.",
+    "full_reading": "core",
+    "readers": 2,
+    "in_library": true
+   },
+   "notes_scope": "Question-first search: read in full by two independent AI-assisted readers; both rated it core.",
+   "resources": []
+  },
+  {
+   "id": "berthet-rigollet-2013-sparse-pca",
+   "title": "Computational Lower Bounds for Sparse PCA",
+   "url": "https://arxiv.org/abs/1304.0828",
+   "published_at": "2013-04-03",
+   "duration_seconds": null,
+   "screening": {
+    "id": "berthet-rigollet-2013-sparse-pca",
+    "index": 10,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Statistical learning theory",
+    "person": "Quentin Berthet",
+    "speaker": "Quentin Berthet, Philippe Rigollet",
+    "format": "writing",
+    "theme": [
+     "Statistical learning theory"
+    ],
+    "publisher_promise": "For detecting a k-sparse direction of elevated variance in d dimensions from n samples, the paper shows that the best possible detection level over all tests is about sqrt(k log d / n), that a polynomial-time semidefinite test reaches about sqrt(k^2 log d / n), and that, if planted clique is hard on average, no randomized polynomial-time test can beat sqrt(k^alpha / n) for any alpha < 2; the computational price is roughly a factor sqrt(k).",
+    "screening_reason": "For detecting a k-sparse direction of elevated variance in d dimensions from n samples, the paper shows that the best possible detection level over all tests is about sqrt(k log d / n), that a polynomial-time semidefinite test reaches about sqrt(k^2 log d / n), and that, if planted clique is hard on average, no randomized polynomial-time test can beat sqrt(k^alpha / n) for any alpha < 2; the computational price is roughly a factor sqrt(k). Two independent AI-assisted full readings in December 2026 both rated it core. COLT 2013; arXiv 1304.0828. Rubric: A✓ B✓ C✓ · D 1 · E 2 · F 2.",
+    "evidence": [],
+    "transcript_question": "What in the reduction carries planted clique hardness to the statistical problem, and how far does the gap mechanism extend beyond sparse PCA?",
+    "caveat": "All 20 pages of arXiv version 2 read. Mostly technical argument; the conceptual discussion is brief. The rating rests on two AI-assisted readings of the text; no person has checked them.",
+    "full_reading": "core",
+    "readers": 2,
+    "in_library": true
+   },
+   "notes_scope": "Question-first search: read in full by two independent AI-assisted readers; both rated it core.",
+   "resources": []
+  },
+  {
+   "id": "sharma-kaplan-2020-data-manifold",
+   "title": "A Neural Scaling Law from the Dimension of the Data Manifold",
+   "url": "https://arxiv.org/abs/2004.10802",
+   "published_at": "2020-04-22",
+   "duration_seconds": null,
+   "screening": {
+    "id": "sharma-kaplan-2020-data-manifold",
+    "index": 11,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Deep learning theory",
+    "person": "Utkarsh Sharma",
+    "speaker": "Utkarsh Sharma, Jared Kaplan",
+    "format": "writing",
+    "theme": [
+     "Deep learning theory"
+    ],
+    "publisher_promise": "In the plentiful-data regime, a well-trained network behaves like a piecewise-linear regressor on a data manifold of intrinsic dimension d.",
+    "screening_reason": "In the plentiful-data regime, a well-trained network behaves like a piecewise-linear regressor on a data manifold of intrinsic dimension d. Shrinking each region by a factor of 2 costs 2^d times more parameters, and the squared error of a piecewise-linear fit scales as s^4, so loss falls as N^{-alpha} with alpha >= ~4/d (equality in the generic case). Two independent AI-assisted full readings in December 2026 both rated it core. arXiv 2004.10802. Rubric: A✓ B✓ C✓ · D 2 · E 2 · F 2.",
+    "evidence": [],
+    "transcript_question": "Why does the 4/d prediction fail for language models, and is the inequality a law or an artifact of the piecewise-linear picture?",
+    "caveat": "All 29 pages of arXiv version 1 read. The dimension is measured in the trained model's own activations, not in the raw data. The rating rests on two AI-assisted readings of the text; no person has checked them.",
+    "full_reading": "core",
+    "readers": 2,
+    "in_library": true
+   },
+   "notes_scope": "Question-first search: read in full by two independent AI-assisted readers; both rated it core.",
+   "resources": []
+  },
+  {
+   "id": "abbe-sandon-2020-poly-time",
+   "title": "Poly-time universality and limitations of deep learning",
+   "url": "https://arxiv.org/abs/2001.02992",
+   "published_at": "2020-01-07",
+   "duration_seconds": null,
+   "screening": {
+    "id": "abbe-sandon-2020-poly-time",
+    "index": 12,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Deep learning theory",
+    "person": "Emmanuel Abbe",
+    "speaker": "Emmanuel Abbe, Colin Sandon",
+    "format": "writing",
+    "theme": [
+     "Deep learning theory"
+    ],
+    "publisher_promise": "Which function distributions a gradient-trained network can learn in polynomial time depends on the training procedure, not only on the class: SGD with batch size 1 on a constructed polynomial-size net can emulate any polynomial-time learning algorithm (even with small noise), while full or large-batch noisy GD cannot learn any distribution whose cross-predictability (average squared correlation between two random target functions) is super-polynomially small.",
+    "screening_reason": "Which function distributions a gradient-trained network can learn in polynomial time depends on the training procedure, not only on the class: SGD with batch size 1 on a constructed polynomial-size net can emulate any polynomial-time learning algorithm (even with small noise), while full or large-batch noisy GD cannot learn any distribution whose cross-predictability (average squared correlation between two random target functions) is super-polynomially small. Two independent AI-assisted full readings in December 2026 both rated it core. arXiv 2001.02992, 74 pages. Rubric: A✓ B✓ C✓ · D 2 · E 2 · F 2.",
+    "evidence": [],
+    "transcript_question": "Is cross-predictability a usable measure of which target distributions gradient methods can learn, and what does the universality construction rely on?",
+    "caveat": "A 74-page paper. The introduction, all results and the proofs of Theorems 3 to 5 were read; both readers skipped most of the long emulation proofs after page 38. The rating rests on two AI-assisted readings of the text; no person has checked them.",
+    "full_reading": "core",
+    "readers": 2,
+    "in_library": true
+   },
+   "notes_scope": "Question-first search: read in full by two independent AI-assisted readers; both rated it core.",
+   "resources": []
+  },
+  {
+   "id": "ben-arous-gheissari-jagannath-2021-online-sgd",
+   "title": "Online stochastic gradient descent on non-convex losses from high-dimensional inference",
+   "url": "https://www.jmlr.org/papers/volume22/20-1288/20-1288.pdf",
+   "published_at": null,
+   "duration_seconds": null,
+   "screening": {
+    "id": "ben-arous-gheissari-jagannath-2021-online-sgd",
+    "index": 13,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Deep learning theory",
+    "person": "Gérard Ben Arous",
+    "speaker": "Gérard Ben Arous, Reza Gheissari, Aukosh Jagannath",
+    "format": "writing",
+    "theme": [
+     "Deep learning theory"
+    ],
+    "publisher_promise": "For rank-one estimation on the sphere, one quantity of the population loss decides how many samples online SGD needs from a random start: the information exponent k, the order of the first nonzero derivative at the equator.",
+    "screening_reason": "For rank-one estimation on the sphere, one quantity of the population loss decides how many samples online SGD needs from a random start: the information exponent k, the order of the first nonzero derivative at the equator. Two independent AI-assisted full readings in December 2026 both rated it core. Journal of Machine Learning Research 22(106), 2021. Rubric: A✓ B✓ C✓ · D 1 · E 2 · F 2.",
+    "evidence": [],
+    "transcript_question": "How far does the information exponent extend beyond online SGD from random start on these single-index-type losses?",
+    "caveat": "All 51 pages read, including the appendices. The rating rests on two AI-assisted readings of the text; no person has checked them.",
+    "full_reading": "core",
+    "readers": 2,
+    "in_library": true
+   },
+   "notes_scope": "Question-first search: read in full by two independent AI-assisted readers; both rated it core.",
+   "resources": []
+  },
+  {
+   "id": "watanabe-2022-algebraic-geometry-bayes",
+   "title": "Recent Advances in Algebraic Geometry and Bayesian Statistics",
+   "url": "https://arxiv.org/abs/2211.10049",
+   "published_at": "2022-11-18",
+   "duration_seconds": null,
+   "screening": {
+    "id": "watanabe-2022-algebraic-geometry-bayes",
+    "index": 14,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Bayesian / probabilistic modeling",
+    "person": "Sumio Watanabe",
+    "speaker": "Sumio Watanabe",
+    "format": "writing",
+    "theme": [
+     "Bayesian / probabilistic modeling"
+    ],
+    "publisher_promise": "In nonidentifiable models (neural networks, mixtures, HMMs, matrix factorization), the set of optimal parameters has singularities, so Laplace and Fisher-information asymptotics fail.",
+    "screening_reason": "In nonidentifiable models (neural networks, mixtures, HMMs, matrix factorization), the set of optimal parameters has singularities, so Laplace and Fisher-information asymptotics fail. Hironaka's resolution of singularities puts the average log-likelihood ratio into normal-crossing form K(g(u)) = u^{2k}. Two independent AI-assisted full readings in December 2026 both rated it core. arXiv 2211.10049, a review. Rubric: A✓ B✓ C✓ · D 1 · E 2 · F 2.",
+    "evidence": [],
+    "transcript_question": "When does the learning coefficient fall below half the parameter count, and how can it be measured for a given model and data distribution?",
+    "caveat": "All 29 pages read. A review, so most proofs are in the papers and books it cites. The rating rests on two AI-assisted readings of the text; no person has checked them.",
+    "full_reading": "core",
+    "readers": 2,
+    "in_library": true
+   },
+   "notes_scope": "Question-first search: read in full by two independent AI-assisted readers; both rated it core.",
+   "resources": []
+  },
+  {
+   "id": "finzi-2026-epiplexity",
+   "title": "From Entropy to Epiplexity: Rethinking Information for Computationally Bounded Intelligence",
+   "url": "https://arxiv.org/abs/2601.03220",
+   "published_at": "2026-01-06",
+   "duration_seconds": null,
+   "screening": {
+    "id": "finzi-2026-epiplexity",
+    "index": 15,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Algorithmic information / universal induction",
+    "person": "Marc Finzi",
+    "speaker": "Marc Finzi, Shikai Qiu, Yiding Jiang, Pavel Izmailov, J. Zico Kolter, Andrew Gordon Wilson",
+    "format": "writing",
+    "theme": [
+     "Algorithmic information / universal induction"
+    ],
+    "publisher_promise": "Defines information relative to a computationally bounded observer: the time-bounded MDL-optimal program P* splits data into epiplexity S_T = |P*| (learnable structure) and time-bounded entropy H_T = E[log 1/P*(X)] (randomness the observer cannot predict).",
+    "screening_reason": "Defines information relative to a computationally bounded observer: the time-bounded MDL-optimal program P* splits data into epiplexity S_T = |P*| (learnable structure) and time-bounded entropy H_T = E[log 1/P*(X)] (randomness the observer cannot predict). Two independent AI-assisted full readings in December 2026 both rated it core. arXiv 2601.03220, 65 pages. Rubric: A✓ B✓ C✓ · D 2 · E 2 · F 2.",
+    "evidence": [],
+    "transcript_question": "Are the loss-curve estimators faithful to the definition, and do the order-dependence and deterministic-creation claims follow from it or only from experiments?",
+    "caveat": "A 65-page paper. The main text and most appendices were read; pp. 54–58 (some proofs and experimental setup) were skipped by one reader. The rating rests on two AI-assisted readings of the text; no person has checked them.",
+    "full_reading": "core",
+    "readers": 2,
+    "in_library": true
+   },
+   "notes_scope": "Question-first search: read in full by two independent AI-assisted readers; both rated it core.",
+   "resources": []
+  },
+  {
+   "id": "2soMp8k8JSM",
+   "title": "Singular Learning Theory, Deep Learning, and AI Alignment",
+   "url": "https://www.youtube.com/watch?v=2soMp8k8JSM&t=6s",
+   "published_at": "2024-05-08",
+   "duration_seconds": 1903,
+   "screening": {
+    "id": "2soMp8k8JSM",
+    "index": 16,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Bayesian / probabilistic modeling",
+    "person": "Sumio Watanabe",
+    "speaker": "Sumio Watanabe",
+    "format": "lecture",
+    "theme": [
+     "Bayesian / probabilistic modeling"
+    ],
+    "publisher_promise": "Deep networks are nonregular models whose posterior is not approximately normal, so algebro-geometric tools are needed; marginal likelihood and generalization error are expressed through birational invariants (workshop abstract).",
+    "screening_reason": "The originator of singular learning theory presents it himself in a 31-minute workshop talk, on the same theory as his 2022 review in this source. Found by searching for his lectures; details verified on the source page; not watched. Rubric: A✓ B✓ · C–F not assessed.",
+    "evidence": [],
+    "transcript_question": "Does the talk derive why the learning coefficient replaces the parameter count or only state it, and how much of it is about AI alignment?",
+    "caveat": "First of five talks in one workshop video; it runs from 00:00:06 to about 00:31:49 (video description), and the link opens at its start. Talk given 20 March 2024 at RIKEN AIP, Tokyo; uploaded 8 May 2024. Verified with yt-dlp: title, RIKEN AIP channel, description and chapter list. Part of the talk applies the theory to AI alignment. Not watched.",
+    "companion_paper": "watanabe-2022-algebraic-geometry-bayes"
+   },
+   "notes_scope": "Question-first search: found by searching for the lectures of the author of a core paper; details verified on the source page; not watched.",
+   "resources": []
+  },
+  {
+   "id": "watanabe-2008-msri-singular-estimation",
+   "title": "Algebraic Geometrical Method in Singular Statistical Estimation",
+   "url": "https://legacy.slmath.org/workshops/484/schedules/3868",
+   "published_at": "2008-12-17",
+   "duration_seconds": null,
+   "screening": {
+    "id": "watanabe-2008-msri-singular-estimation",
+    "index": 17,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Bayesian / probabilistic modeling",
+    "person": "Sumio Watanabe",
+    "speaker": "Sumio Watanabe",
+    "format": "lecture",
+    "theme": [
+     "Bayesian / probabilistic modeling"
+    ],
+    "publisher_promise": "The algebraic-geometric method for estimation in singular statistical models; the workshop page gives the title only.",
+    "screening_reason": "Watanabe's own lecture, in a one-hour slot, on the algebraic-geometric method behind singular learning theory. Found by searching for his lectures; details verified on the source page; not watched. Rubric: A✓ B✓ · C–F not assessed.",
+    "evidence": [],
+    "transcript_question": "Is this the clearest derivation of the resolution-of-singularities argument, and is the 2008 recording usable?",
+    "caveat": "MSRI (now SLMath) Algebraic Statistics workshop, 15–18 December 2008; the date is the talk's. The schedule page lists the talk and hosts the video; it has no abstract, so the content is inferred from the title. Scheduled as a one-hour slot; length not measured. Recording quality unknown. Not watched.",
+    "companion_paper": "watanabe-2022-algebraic-geometry-bayes"
+   },
+   "notes_scope": "Question-first search: found by searching for the lectures of the author of a core paper; details verified on the source page; not watched.",
+   "resources": []
+  },
+  {
+   "id": "B1FvxbHR3Z8",
+   "title": "SLT Summit 2023 - Keynote by Sumio Watanabe",
+   "url": "https://www.youtube.com/watch?v=B1FvxbHR3Z8",
+   "published_at": "2023-06-23",
+   "duration_seconds": 1776,
+   "screening": {
+    "id": "B1FvxbHR3Z8",
+    "index": 18,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Bayesian / probabilistic modeling",
+    "person": "Sumio Watanabe",
+    "speaker": "Sumio Watanabe",
+    "format": "lecture",
+    "theme": [
+     "Bayesian / probabilistic modeling"
+    ],
+    "publisher_promise": "Keynote at the 2023 summit on singular learning theory. The video has no description; its one chapter is titled 'Mathematics of AI alignment'.",
+    "screening_reason": "The originator's keynote to the meeting built around his theory, half an hour long. Found by searching for his lectures; details verified on the source page; not watched. Rubric: A✓ B✓ · C–F not assessed.",
+    "evidence": [],
+    "transcript_question": "Which parts of the theory does the keynote set out, and does it add anything to the 2022 review?",
+    "caveat": "Verified with yt-dlp: title, channel 'SLT & AI Safety', upload 2023-06-23, 1,776 s. No abstract, so the content rests on the title and one chapter name. Not watched.",
+    "companion_paper": "watanabe-2022-algebraic-geometry-bayes"
+   },
+   "notes_scope": "Question-first search: found by searching for the lectures of the author of a core paper; details verified on the source page; not watched.",
+   "resources": []
+  },
+  {
+   "id": "R--etZS1RRw",
+   "title": "Simplicity, Knowledge, and Reality",
+   "url": "https://www.youtube.com/watch?v=R--etZS1RRw",
+   "published_at": "2021-01-13",
+   "duration_seconds": 7479,
+   "screening": {
+    "id": "R--etZS1RRw",
+    "index": 19,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Algorithmic information / universal induction",
+    "person": "Kevin T. Kelly",
+    "speaker": "Kevin T. Kelly",
+    "format": "lecture",
+    "theme": [
+     "Algorithmic information / universal induction"
+    ],
+    "publisher_promise": "Presents a link between simplicity, knowledge and reality in Russell's work and sets out to justify Occam's razor, which Russell used without justifying (video abstract).",
+    "screening_reason": "Kelly's own two-hour lecture on why a bias toward simplicity helps find the truth, the subject of his 2010 chapter in this source. Found by searching for his lectures; details verified on the source page; not watched. Rubric: A✓ B✓ · C–F not assessed.",
+    "evidence": [],
+    "transcript_question": "Does the lecture prove the Ockham result or sketch it, and how does its topological definition of simplicity compare with the efficiency theorem in the 2010 chapter?",
+    "caveat": "Verified with yt-dlp: channel 'Logic Group at PKU', upload 2021-01-13, 7,479 s, abstract and chapter list (possible worlds, verifiability, the problem of induction, simplicity, an 'Ockham proposition'). The length includes discussion. Not watched.",
+    "companion_paper": "kelly-2010-simplicity-truth-probability"
+   },
+   "notes_scope": "Question-first search: found by searching for the lectures of the author of a core paper; details verified on the source page; not watched.",
+   "resources": []
+  },
+  {
+   "id": "abbe-2021-silo-limits-sgd",
+   "title": "Fundamental limits of (S)GD on neural networks",
+   "url": "https://silo.wisc.edu/04212021",
+   "published_at": "2021-04-21",
+   "duration_seconds": null,
+   "screening": {
+    "id": "abbe-2021-silo-limits-sgd",
+    "index": 20,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Deep learning theory",
+    "person": "Emmanuel Abbe",
+    "speaker": "Emmanuel Abbe",
+    "format": "lecture",
+    "theme": [
+     "Deep learning theory"
+    ],
+    "publisher_promise": "Which function classes neural networks trained by SGD or GD can learn, compared with PAC and statistical-query learning, plus separations from kernel methods (seminar abstract).",
+    "screening_reason": "Abbe's own seminar on the result of the 2020 paper in this source: what gradient-trained networks can and cannot learn. Found by searching for his lectures; details verified on the source page; not watched. Rubric: A✓ B✓ · C–F not assessed.",
+    "evidence": [],
+    "transcript_question": "Is the cross-predictability lower bound derived in the talk, and what does the equivalence between SGD and PAC learning assume about initialization?",
+    "caveat": "SILO seminar, Wisconsin Institute for Discovery, 21 April 2021, given remotely. The seminar page carries the abstract and links the recording on Vimeo (vimeo.com/588512910). Scheduled as a one-hour slot; length not measured. Not watched.",
+    "companion_paper": "abbe-sandon-2020-poly-time"
+   },
+   "notes_scope": "Question-first search: found by searching for the lectures of the author of a core paper; details verified on the source page; not watched.",
+   "resources": []
+  },
+  {
+   "id": "07PXcIr79VA",
+   "title": "Fundamental Limits of Gradient-Based Learning on Neural Networks",
+   "url": "https://www.youtube.com/watch?v=07PXcIr79VA",
+   "published_at": "2025-12-15",
+   "duration_seconds": 2355,
+   "screening": {
+    "id": "07PXcIr79VA",
+    "index": 21,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Deep learning theory",
+    "person": "Emmanuel Abbe",
+    "speaker": "Emmanuel Abbe",
+    "format": "lecture",
+    "theme": [
+     "Deep learning theory"
+    ],
+    "publisher_promise": "Investigates the limits of learning by training neural networks with gradient-based algorithms: with free initialization, SGD is as powerful as PAC learning, while GD is limited to statistical-query learning (talk abstract).",
+    "screening_reason": "A 39-minute version of Abbe's account of the 2020 paper's result, at the Isaac Newton Institute's workshop on the theory of deep learning. Found by searching for his lectures; details verified on the source page; not watched. Rubric: A✓ B✓ · C–F not assessed.",
+    "evidence": [],
+    "transcript_question": "Where does the gap between SGD and GD come from, and which function classes fall in it?",
+    "caveat": "Verified with yt-dlp: channel 'INI Seminar Room 1', 2,355 s, abstract. Talk given 9 August 2021 at the INI workshop 'Theory of deep learning' (MDLW01); uploaded 15 December 2025. Likely overlaps his SILO seminar of April 2021, also in this source. Not watched.",
+    "companion_paper": "abbe-sandon-2020-poly-time"
+   },
+   "notes_scope": "Question-first search: found by searching for the lectures of the author of a core paper; details verified on the source page; not watched.",
+   "resources": []
+  },
+  {
+   "id": "NgRWunFqitI",
+   "title": "When deep learning does not learn",
+   "url": "https://www.youtube.com/watch?v=NgRWunFqitI",
+   "published_at": "2018-12-28",
+   "duration_seconds": 3616,
+   "screening": {
+    "id": "NgRWunFqitI",
+    "index": 22,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Deep learning theory",
+    "person": "Emmanuel Abbe",
+    "speaker": "Emmanuel Abbe",
+    "format": "lecture",
+    "theme": [
+     "Deep learning theory"
+    ],
+    "publisher_promise": "An hour-long seminar on what gradient-trained networks fail to learn; its chapters include the parity problem experiment, theoretical limitations and proof techniques.",
+    "screening_reason": "Abbe's own hour on the limits of deep learning, with the parity experiment and the proof techniques, two years before the paper in this source. Found by searching for his lectures; details verified on the source page; not watched. Rubric: A✓ B✓ · C–F not assessed.",
+    "evidence": [],
+    "transcript_question": "Is the parity lower bound proved here in a simpler form than in the 2020 paper, and what does 'generalization of failure' cover?",
+    "caveat": "Verified with yt-dlp: FODSI channel, upload 2018-12-28, 3,616 s, chapter list. MIFODS and Applied Math joint seminar, Cambridge (US), 3 December 2018. It predates the 2020 paper, so it presents the earlier version of the limits. Not watched.",
+    "companion_paper": "abbe-sandon-2020-poly-time"
+   },
+   "notes_scope": "Question-first search: found by searching for the lectures of the author of a core paper; details verified on the source page; not watched.",
+   "resources": []
+  },
+  {
+   "id": "s6gNj52z3mI",
+   "title": "Learning and Testing for Gradient Descent",
+   "url": "https://www.youtube.com/watch?v=s6gNj52z3mI",
+   "published_at": "2020-12-16",
+   "duration_seconds": 1930,
+   "screening": {
+    "id": "s6gNj52z3mI",
+    "index": 23,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Deep learning theory",
+    "person": "Emmanuel Abbe",
+    "speaker": "Emmanuel Abbe",
+    "format": "lecture",
+    "theme": [
+     "Deep learning theory"
+    ],
+    "publisher_promise": "A 32-minute workshop talk with no abstract; its chapters run from SGD and neural networks through algorithm classes and 'equivalence and separation' to lower bounds and testing.",
+    "screening_reason": "A short Simons Institute talk by Abbe in the year of the paper in this source, on what gradient descent can learn framed as learning versus testing. Found by searching for his lectures; details verified on the source page; not watched. Rubric: A✓ B✓ · C–F not assessed.",
+    "evidence": [],
+    "transcript_question": "Does the short format carry the lower-bound argument or only its statement?",
+    "caveat": "Verified with yt-dlp: Simons Institute channel, upload 2020-12-16, 1,930 s, chapter list. Workshop 'Learning and Testing in High Dimensions'. No abstract, so the content rests on the title and chapter names. Not watched.",
+    "companion_paper": "abbe-sandon-2020-poly-time"
+   },
+   "notes_scope": "Question-first search: found by searching for the lectures of the author of a core paper; details verified on the source page; not watched.",
+   "resources": []
+  },
+  {
+   "id": "PeSFhplFkL4",
+   "title": "Learning Staircases",
+   "url": "https://www.youtube.com/watch?v=PeSFhplFkL4",
+   "published_at": "2021-12-08",
+   "duration_seconds": 3830,
+   "screening": {
+    "id": "PeSFhplFkL4",
+    "index": 24,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Deep learning theory",
+    "person": "Emmanuel Abbe",
+    "speaker": "Emmanuel Abbe, Enric Boix, Theodor Misiakiewicz",
+    "format": "lecture",
+    "theme": [
+     "Deep learning theory"
+    ],
+    "publisher_promise": "Joint talk at the Simons Deep Learning Theory Symposium with no abstract; its chapters cover the vanilla staircase, learning sparse functions on the hypercube, dimension-free dynamics and SGD learnability.",
+    "screening_reason": "The positive side of Abbe's programme: which structure in a target function lets SGD-trained networks learn it step by step. A related later result, not the 2020 paper itself. Found by searching for his lectures; details verified on the source page; not watched. Rubric: A✓ B✓ · C–F not assessed.",
+    "evidence": [],
+    "transcript_question": "What structure in a target function lets SGD learn it hierarchically, and how does that sit with the limits in the 2020 paper?",
+    "caveat": "Verified with yt-dlp: Simons Institute channel, upload 2021-12-08, 3,830 s, three speakers named in the description. Abbe may present only part of the hour. Not watched.",
+    "companion_paper": "abbe-sandon-2020-poly-time"
+   },
+   "notes_scope": "Question-first search: found by searching for the lectures of the author of a core paper; details verified on the source page; not watched.",
+   "resources": []
+  },
+  {
+   "id": "_U8AwUq_aJQ",
+   "title": "From Entropy to Epiplexity",
+   "url": "https://www.youtube.com/watch?v=_U8AwUq_aJQ",
+   "published_at": "2026-04-12",
+   "duration_seconds": 4071,
+   "screening": {
+    "id": "_U8AwUq_aJQ",
+    "index": 25,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Algorithmic information / universal induction",
+    "person": "Andrew Gordon Wilson",
+    "speaker": "Andrew Gordon Wilson, Marc Finzi",
+    "format": "lecture",
+    "theme": [
+     "Algorithmic information / universal induction"
+    ],
+    "publisher_promise": "A talk of about 1 hour 7 minutes with questions on the epiplexity paper. Chapters: three information paradoxes, structure versus noise in data, computation and cryptography, formalizing epiplexity, estimation techniques, emergence and compute bounds.",
+    "screening_reason": "Two of the paper's authors present it themselves, with the definition, the estimators and the paradoxes it is meant to resolve. Found by searching for the authors' lectures; details verified on the source page; not watched. Rubric: A✓ B✓ · C–F not assessed.",
+    "evidence": [],
+    "transcript_question": "Does the talk make the definition and its estimators clearer than the paper, and which of the three paradoxes does it resolve by argument and not by experiment?",
+    "caveat": "Verified with yt-dlp: title crediting Andrew Wilson and Marc Finzi, channel 'Michael Levin's Academic Content', upload 2026-04-12, 4,071 s, description and chapter list. Includes questions and answers. Not watched.",
+    "companion_paper": "finzi-2026-epiplexity"
+   },
+   "notes_scope": "Question-first search: found by searching for the lectures of the author of a core paper; details verified on the source page; not watched.",
+   "resources": []
+  },
+  {
+   "id": "janzing-2012-pirsa-algorithmic-markov",
+   "title": "The Algorithmic Markov Condition as a Foundation of Causal Inference",
+   "url": "https://pirsa.org/12040060",
+   "published_at": "2012-04-10",
+   "duration_seconds": null,
+   "screening": {
+    "id": "janzing-2012-pirsa-algorithmic-markov",
+    "index": 26,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Causality",
+    "person": "Dominik Janzing",
+    "speaker": "Dominik Janzing",
+    "format": "lecture",
+    "theme": [
+     "Causality"
+    ],
+    "publisher_promise": "Argues that the joint distribution of just two variables often reveals causal direction, and that this asymmetry follows from his algorithmic causal Markov condition, which links Kolmogorov complexity to causality (talk abstract).",
+    "screening_reason": "Janzing's own seminar on the condition introduced in the paper in this source. Found by searching for his lectures; details verified on the source page; not watched. Rubric: A✓ B✓ · C–F not assessed.",
+    "evidence": [],
+    "transcript_question": "How is the independence of cause and mechanism justified from the algorithmic condition, and what does the link to the arrow of time add?",
+    "caveat": "Perimeter Institute Quantum Foundations seminar, 10 April 2012 (PIRSA:12040060); the page hosts the recording and the abstract. Length not listed. Given to a physics audience and ends by inviting quantum generalizations. Not watched.",
+    "companion_paper": "janzing-schoelkopf-2008-algorithmic-markov"
+   },
+   "notes_scope": "Question-first search: found by searching for the lectures of the author of a core paper; details verified on the source page; not watched.",
+   "resources": []
+  },
+  {
+   "id": "kaplan-2021-rutgers-scaling-laws",
+   "title": "Scaling Laws in Machine Learning and GPT-3",
+   "url": "https://www.physics.rutgers.edu/het/video/ARCHIVE/2021/01_26_21.html",
+   "published_at": "2021-01-26",
+   "duration_seconds": 6408,
+   "screening": {
+    "id": "kaplan-2021-rutgers-scaling-laws",
+    "index": 27,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Deep learning theory",
+    "person": "Jared Kaplan",
+    "speaker": "Jared Kaplan",
+    "format": "lecture",
+    "theme": [
+     "Deep learning theory"
+    ],
+    "publisher_promise": "Neural network performance follows scaling laws in parameter count, dataset size and training compute, which he argues are precise and highly universal; then how this thinking led to GPT-3 (seminar abstract).",
+    "screening_reason": "Kaplan's own seminar on neural scaling laws, to a physics audience, the year after the paper in this source. Found by searching for his lectures; details verified on the source page; not watched. Rubric: A✓ B✓ · C–F not assessed.",
+    "evidence": [],
+    "transcript_question": "Does he explain the exponents, including the data-manifold account, or only report the laws?",
+    "caveat": "Rutgers NHETC seminar, 26 January 2021; the archive page lists the talk, an mp4 recording and slides. About 107 minutes including questions, read from the file header. The abstract does not say whether the data-manifold explanation is covered. Not watched.",
+    "companion_paper": "sharma-kaplan-2020-data-manifold"
+   },
+   "notes_scope": "Question-first search: found by searching for the lectures of the author of a core paper; details verified on the source page; not watched.",
+   "resources": []
+  },
+  {
+   "id": "Suhp3OLASSo",
+   "title": "Scaling Laws and Their Implications for Coding AI",
+   "url": "https://www.youtube.com/watch?v=Suhp3OLASSo",
+   "published_at": "2022-03-04",
+   "duration_seconds": 4240,
+   "screening": {
+    "id": "Suhp3OLASSo",
+    "index": 28,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Deep learning theory",
+    "person": "Jared Kaplan",
+    "speaker": "Jared Kaplan",
+    "format": "lecture",
+    "theme": [
+     "Deep learning theory"
+    ],
+    "publisher_promise": "Scaling laws as an organizing principle for machine-learning progress: a brief review of scaling laws for generative models, emphasizing language modeling, then scaling results for transfer from natural language to code (seminar abstract).",
+    "screening_reason": "Kaplan's own seminar reviewing scaling laws before turning to code models. Found by searching for his lectures; details verified on the source page; not watched. Rubric: A✓ B✓ · C–F not assessed.",
+    "evidence": [],
+    "transcript_question": "What does he say determines the exponents, and how far do the laws hold for transfer and downstream tasks?",
+    "caveat": "Verified with yt-dlp: Harvard CMSA channel, upload 2022-03-04, 4,240 s, abstract and chapter list. New Technologies in Mathematics Seminar, 2 March 2022. Much of the hour is on code models, so only the first part bears on the explanation of scaling laws. Not watched.",
+    "companion_paper": "sharma-kaplan-2020-data-manifold"
+   },
+   "notes_scope": "Question-first search: found by searching for the lectures of the author of a core paper; details verified on the source page; not watched.",
+   "resources": []
+  },
+  {
+   "id": "berthet-2016-ihes-trade-offs",
+   "title": "Trade-offs in Statistical Learning",
+   "url": "https://www.carmin.tv/en/video/trade-offs-in-statistical-learning",
+   "published_at": "2016-03-23",
+   "duration_seconds": null,
+   "screening": {
+    "id": "berthet-2016-ihes-trade-offs",
+    "index": 29,
+    "decision": "read_transcript",
+    "priority": "high",
+    "track": "main",
+    "school": "Statistical learning theory",
+    "person": "Quentin Berthet",
+    "speaker": "Quentin Berthet",
+    "format": "lecture",
+    "theme": [
+     "Statistical learning theory"
+    ],
+    "publisher_promise": "Constraints on learning procedures (computation time, reliability of observations, communication between agents) and the concrete cost each imposes on statistical performance, shown through several examples (talk abstract).",
+    "screening_reason": "Berthet's own lecture on the price that computational limits put on statistical performance, the subject of the paper in this source. Found by searching for his lectures; details verified on the source page; not watched. Rubric: A✓ B✓ · C–F not assessed.",
+    "evidence": [],
+    "transcript_question": "Is the planted-clique reduction for sparse PCA worked through, and which other trade-offs are given with proofs?",
+    "caveat": "IHES Schlumberger workshop on computational and statistical trade-offs in learning, 23 March 2016; recording hosted on carmin.tv. Length not listed. The slides cover sparse PCA detection and planted-clique lower bounds. Not watched.",
+    "companion_paper": "berthet-rigollet-2013-sparse-pca"
+   },
+   "notes_scope": "Question-first search: found by searching for the lectures of the author of a core paper; details verified on the source page; not watched.",
+   "resources": []
+  }
+ ]
+}

@@ -230,5 +230,15 @@
     "path": "collections/kitp",
     "snapshot_date": "2026-11-22",
     "coverage_note": "Kavli Institute for Theoretical Physics programme talks on learning, neural computation and statistical physics; 2001 talks are RealMedia. Kept only the 9 items that pass the guiding principles."
+  },
+  {
+    "id": "question-first",
+    "name": "Question-first search",
+    "short_name": "Question-first",
+    "url": "https://github.com/ImadDabbura/intelligence-from-first-principles",
+    "format": "Mixed",
+    "path": "collections/question-first",
+    "snapshot_date": "2026-12-12",
+    "coverage_note": "Search from the seven guiding questions for people the Library did not have: 812 found, 198 checked against their own texts, 449 expositions screened, 106 papers read in full. Kept only the 16 papers that two independent readings both rated core, and 14 lectures by their authors on the same ideas (verified on the source page, not watched). The other 614 people were not examined."
   }
 ]

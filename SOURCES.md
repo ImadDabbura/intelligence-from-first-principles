@@ -2,7 +2,7 @@
 
 Each source has its own inventory boundaries. These dates describe the material included here; adding a source does not refresh the others.
 
-23 sources, 712 entries screened, 490 items in the [Library](https://imaddabbura.github.io/intelligence-from-first-principles/).
+24 sources, 742 entries screened, 520 items in the [Library](https://imaddabbura.github.io/intelligence-from-first-principles/).
 
 ## [Machine Learning Street Talk](https://www.youtube.com/@MachineLearningStreetTalk/videos) · Podcast
 
@@ -141,3 +141,9 @@ Max Planck Institute for Mathematics in the Sciences + UCLA seminar, 2020–2026
 **Snapshot:** 22 November 2026 · **Screened:** 9 entries · 18 September 2001 – 14 December 2023 · **In the Library:** 9 · [Source folder](collections/kitp/)
 
 Kavli Institute for Theoretical Physics programme talks on learning, neural computation and statistical physics; 2001 talks are RealMedia. Kept only the 9 items that pass the guiding principles.
+
+## [Question-first search](https://github.com/ImadDabbura/intelligence-from-first-principles) · Mixed
+
+**Snapshot:** 12 December 2026 · **Screened:** 30 entries · 11 September 1987 – 12 April 2026 · **In the Library:** 30 · [Source folder](collections/question-first/)
+
+Search from the seven guiding questions for people the Library did not have: 812 found, 198 checked against their own texts, 449 expositions screened, 106 papers read in full. Kept only the 16 papers that two independent readings both rated core, and 14 lectures by their authors on the same ideas (verified on the source page, not watched). The other 614 people were not examined.
